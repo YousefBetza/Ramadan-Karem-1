@@ -1,0 +1,7932 @@
+[
+ {
+   "academic_id": 2220011,
+   "name": "احمد السيد محمد عبد الجليل رماح",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2220020,
+   "name": "احمد حمدي حسن جاد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2220079,
+   "name": "الحسين ابراهيم السيد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2220095,
+   "name": "ايمن اشرف شعبان عبد المنعم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2220177,
+   "name": "زياد السيد عطيه السيد احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2220259,
+   "name": "عبد الرحمن محمد محمد احمد السملاوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2220366,
+   "name": "محمد حسن فوزي محمود وهدان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2220379,
+   "name": "محمد شعبان مبروك أبو عجيلة",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2220393,
+   "name": "محمد عبد الكريم راشد عبد الحميد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2220440,
+   "name": "محمود محمد عبدالرؤوف عسل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2220512,
+   "name": "هادي حسن جبريل رجب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320011,
+   "name": "احمد ابوالفتوح فرغلى عبد الرحمن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320036,
+   "name": "احمد سامي عبد الجواد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320040,
+   "name": "احمد صبرى محمد سعيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320042,
+   "name": "احمد عاطف محمد عبد الرحيم حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320049,
+   "name": "احمد عبد المنعم احمد فهمى محمد عمر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320060,
+   "name": "احمد كرم محمد محمد ابولابد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320083,
+   "name": "ادهم احمد حسنين احمد احمد بيومى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320086,
+   "name": "ادهم رضا عطا الله الباز منصور",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320088,
+   "name": "ادهم هانى على حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320089,
+   "name": "ارسانيوس مدحت شوقى غطاس غبريال",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320109,
+   "name": "اسماعيل اسامه اسماعيل كامل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320127,
+   "name": "انجى ايهاب محمد حربى احمد عبد العاطى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320166,
+   "name": "بلال سامح محمد ابراهيم مرسي محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320216,
+   "name": "راضى راضى رجب قطب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320226,
+   "name": "رضوى ضياء محمود عبد الحميد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320239,
+   "name": "زياد احمد محمد احمد السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320286,
+   "name": "شهاب الدين محمد احمد هاشم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320300,
+   "name": "شيماء محمد ابراهيم ابو الوفا",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320346,
+   "name": "عبد الرحمن هشام محمود عبد الفضيل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320382,
+   "name": "عصام ياسر حسن بدر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320386,
+   "name": "علاء احمد محمد احمد على",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320400,
+   "name": "عمر حاتم مختار عبد السيد على",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320427,
+   "name": "فارس مصطفى محمد شوقى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320444,
+   "name": "فهد هشام السيد محمد سعيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320445,
+   "name": "فؤاد عماد محمد السيد المرسي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320457,
+   "name": "كريم مصطفى صادق مصطفى محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320458,
+   "name": "كمال جلال كمال ابراهيم عبد المعطى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320459,
+   "name": "كمال محمد كمال المتولي سالم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320464,
+   "name": "لؤي محمد محمود محمد مكاوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320465,
+   "name": "ليلى ايمن سلامة عباسي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320474,
+   "name": "ماهر جمال عبد الفتاح عبدالرحمن عبد الحكيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320475,
+   "name": "مبروكه عاشور سلامه ابوسريع",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320480,
+   "name": "محمد احمد ابراهيم حسين عسران",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320481,
+   "name": "محمد احمد احمد محمد مرعى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320483,
+   "name": "محمد احمد عبد اللطيف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320484,
+   "name": "محمد احمد محمود مسلم احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320514,
+   "name": "محمد شاكر بيومى عبد العظيم بكر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320528,
+   "name": "محمد عبد اللطيف محمد عبد اللطيف عبد العال",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320534,
+   "name": "محمد عصام محمد احمد محمد عيسي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320543,
+   "name": "محمد فضل مسعود ابوبكر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320545,
+   "name": "محمد فوزى مهنا",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320547,
+   "name": "محمد ماجد محمد علي الشرقاوى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320555,
+   "name": "محمد مصطفى مسعود عبد المولى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320572,
+   "name": "محمود الششتاوي الششتاوي الصعيدي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320573,
+   "name": "محمود ربيع محمود يوسف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320584,
+   "name": "محمود فتحى حسن محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320600,
+   "name": "مريم رزق رزق محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320647,
+   "name": "منه الله فتحي محمد رجب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320648,
+   "name": "منه الله محمد السيد محمد السيد خلف الله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320673,
+   "name": "ندى احمد عبد الموجود بدوى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320688,
+   "name": "نهال اشرف شعبان احمد الفقي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320715,
+   "name": "هادى صلاح عبد البارى الحمراوى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320724,
+   "name": "هشام على سعد عبد الباعث الزعويلى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320738,
+   "name": "يحيى احمد محمود محمد حسنين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320744,
+   "name": "يوسف احمد احمد المهدى محمود الفضالى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320761,
+   "name": "يوسف غريب عطا محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320930,
+   "name": "عبدالله علي جابر عبدالله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320931,
+   "name": "عبدالله وائل عبدالله داوود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2320945,
+   "name": "محمد يسري سعيد احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2330021,
+   "name": "احمد محمد احمد حسين منصور حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2330228,
+   "name": "مهند احمد علي حسنين حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420001,
+   "name": "ابرار السيد محمد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420002,
+   "name": "ابراهيم ابو الفتوح ابراهيم عبدالواحد القط",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420003,
+   "name": "ابراهيم حاتم رمضان احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420004,
+   "name": "ابراهيم خميس ابراهيم صالح",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420005,
+   "name": "ابراهيم رمضان محمد الشلقاني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420006,
+   "name": "ابراهيم عبد الرحمن عبد المنعم غندور احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420007,
+   "name": "ابراهيم عبد المؤمن هنداوي هنداوي الفقي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420008,
+   "name": "ابراهيم عبدالرحيم على ابوزيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420009,
+   "name": "ابراهيم علي ابراهيم علي محمود",
+   "customMessage": "عشان انت شخص مميز عن بقية الدفعة حبيت اكتبلك انا بنفسي كل سنة وانت طيب انجكشن وينعاد عليك الايام بخير يارب 😍"
+ },
+ {
+   "academic_id": 2420010,
+   "name": "ابراهيم مرشدي محمد العباسي",
+   "customMessage": "عشان انت شخص مميز عن بقية الدفعة حبيت اكتبلك انا بنفسي كل سنة وانت طيب اخويا مرشدي وينعاد علي الايام بخير يارب والسنة الجاية اشوفك في بيتك مع الصبوحة 😂"
+ },
+ {
+   "academic_id": 2420011,
+   "name": "احسان احمد محمد احمد ابراهيم هزاع",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420012,
+   "name": "احلام جمال عبدالقادر على",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420013,
+   "name": "احمد ابراهيم اسماعيل خلف الله علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420014,
+   "name": "احمد ابراهيم اسماعيل محمد سليم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420015,
+   "name": "احمد احمد احمد احمد جاهين",
+   "customMessage": "عشان انت شخص مميز عن بقية الدفعة حبيت اكتبلك انا بنفسي كل سنة وانت طيب اشاهين وينعاد عليك الايام بخير يارب"
+ },
+ {
+   "academic_id": 2420016,
+   "name": "احمد اسامة صبحي عبد الصادق",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420019,
+   "name": "احمد امين احمد محمد حداد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420020,
+   "name": "احمد ايمن عمر عبد السلام مرعي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420021,
+   "name": "احمد ايهاب احمد عبد المجيد فزاع",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420022,
+   "name": "احمد إبراهيم إبراهيم عبد الدايم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420023,
+   "name": "احمد بدر احمد السيد احمد حمزة",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420024,
+   "name": "احمد جابر عبد الرازق محمد علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420025,
+   "name": "احمد جلال فاروق موسي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420026,
+   "name": "احمد جمال مصطفي محمد الجوهري",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420027,
+   "name": "احمد جوده حسنين نصر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420028,
+   "name": "احمد حافظ عبدالعزيز عبداللطيف حافظ",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420029,
+   "name": "احمد حسام الدين محمود درويش",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420030,
+   "name": "احمد حسام عبدالله فهمي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420031,
+   "name": "احمد حسن محمد حسن محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420032,
+   "name": "احمد حسين علي عبد الحافظ احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420033,
+   "name": "احمد حمدي احمد حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420034,
+   "name": "احمد خالد فتحي ثابت",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420035,
+   "name": "احمد خالد محمود الجنبيهي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420036,
+   "name": "احمد خميس عبد السميع",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420037,
+   "name": "احمد رشاد عبد العزيز عبد الصبور",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420038,
+   "name": "احمد رفاعي عاطف مرسي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420039,
+   "name": "احمد رفيق صبري احمد علي العبد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420040,
+   "name": "احمد رمضان حامد خليل يوسف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420042,
+   "name": "احمد سامح ابوالفضل محمد علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420043,
+   "name": "احمد سامح محمود السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420044,
+   "name": "احمد شرف احمد عثمان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420046,
+   "name": "احمد شعبان السيد شحاته",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420047,
+   "name": "احمد شوقي الشرنوبي شوقي الشرنوبي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420048,
+   "name": "احمد صبحي على محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420049,
+   "name": "احمد طارق محمد علي احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420050,
+   "name": "احمد عادل محمد السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420051,
+   "name": "احمد عادل محمد ابو اليزيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420053,
+   "name": "احمد عبد الله محمد فتحي محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420054,
+   "name": "احمد عبد المطلب محمد عبد المطلب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420055,
+   "name": "احمد عبدالرحمن عبدالمنعم غندور",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420056,
+   "name": "احمد عبدالمجيد احمد عبدالمجيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420057,
+   "name": "احمد عبده علي عبدالله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420058,
+   "name": "احمد علاء يسري الدسوقي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420059,
+   "name": "احمد علي احمد علي علي العياط",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420060,
+   "name": "احمد علي عبد العظيم إبراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420061,
+   "name": "احمد علي عبدالمنعم عشماوي عشماوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420063,
+   "name": "احمد عوض عبدالحليم حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420064,
+   "name": "احمد عيد محمد على السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420065,
+   "name": "احمد فرحات عبد المنعم عبد الدايم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420066,
+   "name": "احمد كرم احمد ابوليله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420067,
+   "name": "احمد كمال احمد محمد الشرنوبي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420068,
+   "name": "احمد ماهر محمد شويرب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420069,
+   "name": "احمد محمد احمد بدر الدين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420070,
+   "name": "احمد محمد السيد ابراهيم بلال",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420071,
+   "name": "احمد محمد السيد عثمان زيدان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420072,
+   "name": "احمد محمد ثابت على",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420073,
+   "name": "احمد محمد جنيدي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420074,
+   "name": "احمد محمد حسن احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420075,
+   "name": "احمد محمد خميس عبد السلام محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420076,
+   "name": "احمد محمد خميس محمد علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420077,
+   "name": "احمد محمد رجب محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420078,
+   "name": "احمد محمد شعبان السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420079,
+   "name": "احمد محمد عبد التواب عبد الحميد بريك",
+   "customMessage": "عشان انت شخص مميز عن بقية الدفعة حبيت اكتبلك انا بنفسي كل سنة وانت طيب اخويا توبا وينعاد عليك الايام بخير يارب ونخلص المشروع الي مش عارفين هو اي علي خير يارب"
+ },
+ {
+   "academic_id": 2420080,
+   "name": "احمد محمد عبد الوهاب شعير",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420081,
+   "name": "احمد محمد عبدالمنعم محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420082,
+   "name": "احمد محمد محمد اسماعيل غطاس",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420083,
+   "name": "احمد محمد محمد عبدالمنعم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420084,
+   "name": "احمد محمد منصور عبده",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420085,
+   "name": "احمد محمود ابوالسعود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420087,
+   "name": "احمد محمود احمد السمان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420088,
+   "name": "احمد محمود سعد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420090,
+   "name": "احمد محمود مصطفى احمد خليفه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420091,
+   "name": "احمد ناصر عبد الحميد اسماعيل محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420092,
+   "name": "احمد نجاح ابراهيم علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420093,
+   "name": "ادم ابراهيم عبد النبي ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420094,
+   "name": "ادهم احمد محمد فاروق على محمد الصبروتى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420095,
+   "name": "ادهم خالد السيد عبد الله عوض",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420097,
+   "name": "ادهم شريف محمد احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420098,
+   "name": "ادهم عبد الغني سعيد دويدار",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420099,
+   "name": "ادهم عبد المحسن السيد طبق",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420100,
+   "name": "ادهم ماهر داود سليم سالم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420101,
+   "name": "ادهم معتصم رزق تسن ريحان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420102,
+   "name": "ادهم وليد علي شحاته",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420103,
+   "name": "اروا عبدالرازق عبدالحميد عبدالرازق",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420104,
+   "name": "اسامة عبد القادر عبد الحميد عبد الحميد خميس",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420105,
+   "name": "اسامه رمضان توفيق محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420106,
+   "name": "اسامه سامى سالم محمد يوسف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420107,
+   "name": "اسامه عصام ابراهيم ابراهيم ابو حمامه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420108,
+   "name": "اسامه محمود السيد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420110,
+   "name": "اسراء سامي ابراهيم محمد بريك",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420111,
+   "name": "اسراء عاطف علي محمود عيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420112,
+   "name": "اسراء علي صبري حسن السيد مشالي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420113,
+   "name": "اسراء فتح الله محمد محمد فتح الله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420114,
+   "name": "اسراء نصر ابو العينين ابراهيم ابو العينين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420115,
+   "name": "اسلام سعيد عبدالجليل سعيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420116,
+   "name": "اسلام عبد المجيد حسن حسن ابو خضر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420117,
+   "name": "اسلام عبداللطيف فرحات عبداللطيف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420118,
+   "name": "اسلام علي عبدالفتاح عبداللباعث العبد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420119,
+   "name": "اسلام عماد الدين محمد سعيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420120,
+   "name": "اسلام كرم عبدالمنعم محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420121,
+   "name": "اسلام محمد الخطيب حسانين علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420122,
+   "name": "اسلام محمد محمد حسن الكايش",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420123,
+   "name": "اسلام محمود محمد محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420124,
+   "name": "اسماء الطنطاوي سند مرسي الطنطاوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420125,
+   "name": "اسماء ايمن محمد علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420126,
+   "name": "اسماء سعيد ابوالوفا محمد عثمان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420127,
+   "name": "اسماء علي عبد الغفار فرحات جابر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420128,
+   "name": "اسماء كامل احمد محمد ابو السعود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420129,
+   "name": "اسماء مهدي عدلى الغنام",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420130,
+   "name": "اسماعيل رمضان فتحي عبدالحليم نويجي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420131,
+   "name": "اسماعيل محمد احمد محمد الزناتي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420132,
+   "name": "اشجان عبد الستار عاطف الجندي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420133,
+   "name": "افرايم عماد نبيل بنيامين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420134,
+   "name": "افنان محمد السيد سنوسي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420136,
+   "name": "الاء احمد محمد احمد البهواشى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420137,
+   "name": "الاء محمد جاد محمد جاد عيسي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420138,
+   "name": "الاء محمد طلعت محمد ابراهيم بدر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420139,
+   "name": "الاء محمد فوزى عبد الحميد كشاف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420140,
+   "name": "الاء محمد محمد عبدالحميد زوين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420141,
+   "name": "الاء مصطفى صالح محمد إبراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420142,
+   "name": "الاء مصطفي عبد الشافي احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420143,
+   "name": "الزهراء احمد السيد البسطويسي المسيري",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420144,
+   "name": "السيد مصطفى السيد ابراهيم",
+   "customMessage": "عشان انت شخص مميز عن بقية الدفعة حبيت اكتبلك انا بنفسي كل سنة وانت طيب اخويا السيد وينعاد عليك الايام بخير يارب"
+ },
+ {
+   "academic_id": 2420145,
+   "name": "امر الهامي ابراهيم خليل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420146,
+   "name": "امل سامي كمال حسن بلتاجي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420147,
+   "name": "امل صبري جمعه عبدالخير",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420148,
+   "name": "امل محمد سعد ابراهيم النجار",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420149,
+   "name": "امل ياسر فضل عبد القادر ابو بكر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420150,
+   "name": "امنية ربيع اسماعيل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420151,
+   "name": "امنيه الخضرى عبدالعزيز احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420152,
+   "name": "امنيه عماد عوني ابو زيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420153,
+   "name": "امير ابو النجاه رمضان ابو النجاه العجواني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420154,
+   "name": "امير جمال غريب عبدالمطلب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420155,
+   "name": "اميرة سالم شحات عبد المجيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420156,
+   "name": "اميره جبريل محمد ضيف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420157,
+   "name": "اميره حسن عبدالحميد حسن السحلى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420158,
+   "name": "اميره سعد عبد العزيز سعد ابوحسين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420159,
+   "name": "اميره صبحي ابراهيم عبدالعاطي شرف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420160,
+   "name": "اميره محمد حسين محمد النحراوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420161,
+   "name": "اميره محمود بدري محمد ملكي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420162,
+   "name": "اميره مرسي محمد مرسي زقزوق",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420163,
+   "name": "امين اشرف جابر زكي عبدالله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420164,
+   "name": "امينة يحيى محمد محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420165,
+   "name": "امينه محمد محمد عبدالرازق",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420166,
+   "name": "انجي اسماعيل احمد عبد المولي احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420167,
+   "name": "انس ابراهيم امين عبد المجيد صالح",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420168,
+   "name": "انس احمد محمد احمد علي ورده",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420169,
+   "name": "انس محمد عبد القادر مصطفي محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420171,
+   "name": "ايات محمد علي محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420172,
+   "name": "اياد احمد السيد جاد الكريم رشوان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420173,
+   "name": "اية محمد عبدالفتاح محمود شرف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420174,
+   "name": "ايمان ابراهيم محمد زيدان يوسف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420175,
+   "name": "ايمان السعيد صالح المغربي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420176,
+   "name": "ايمان رافت عبد السيد ابراهيم المزين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420177,
+   "name": "ايمان علاء محمد مغازي النواجي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420178,
+   "name": "ايمان محمد امين حسنين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420179,
+   "name": "ايمان محمد عبد الغني محمد متولي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420180,
+   "name": "ايمان محمد فتحي رياض البيومي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420181,
+   "name": "ايمان محمد فرج اسماعيل شراكي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420182,
+   "name": "ايمان محمود امين محمد هنه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420183,
+   "name": "ايمان مسعد عبد المجيد علي صالح",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420184,
+   "name": "ايمان نبيل محمد الصافي سعد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420185,
+   "name": "ايمن ماجد عبدالقادر سماقية",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420186,
+   "name": "ايه السيد عبد المنعم السيد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420187,
+   "name": "ايه إسلام حسن جمال",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420188,
+   "name": "ايه حسن يوسف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420189,
+   "name": "ايه خميس شعبان بصل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420190,
+   "name": "ايه فايز عبد الستار عبد الجليل عيد حمدان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420191,
+   "name": "إبراهيم أحمد محمد مرسي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420192,
+   "name": "إبراهيم أسامة إبراهيم أحمد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420193,
+   "name": "إبراهيم سعيد إبراهيم عبدالقادر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420194,
+   "name": "إبراهيم علي فرج مسعود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420195,
+   "name": "إبراهيم محمد محمد عبدالباقى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420196,
+   "name": "إسراء أحمد السيد عبدالعال داود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420197,
+   "name": "إسراء مجدي عطية صالح",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420198,
+   "name": "إسلام أحمد حسن محمد غطاس",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420199,
+   "name": "إسلام طارق عبد الرازق على الكناني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420200,
+   "name": "إهداء حسين راشد حامد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420201,
+   "name": "إيمان عاطف احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420202,
+   "name": "إيمان محمد رمضان منصور الجويلى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420203,
+   "name": "إيهاب فريد حلمي كيرلس",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420204,
+   "name": "أبانوب مينا سامى حبيب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420205,
+   "name": "أبرار ياسر حسن أحمد علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420206,
+   "name": "أحمد السيد سعد ابراهيم حموده",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420207,
+   "name": "أحمد الشافعي عبد المنعم علي محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420208,
+   "name": "أحمد انور عبدالونيس عطيه غمرى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420209,
+   "name": "أحمد إبراهيم أحمد إبراهيم أحمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420210,
+   "name": "أحمد خالد احمد علي علي محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420211,
+   "name": "أحمد خالد كامل محمود إبراهيم سلامة",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420212,
+   "name": "أحمد رجب رمضان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420213,
+   "name": "أحمد سامي إمام عبدالفتاح",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420214,
+   "name": "أحمد سعيد جابر احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420215,
+   "name": "أحمد شعبان عبد المنعم اسماعيل رضوان",
+   "customMessage": "عشان انت شخص مميز عن بقية الدفعة حبيت اكتبلك انا بنفسي كل سنة وانت طيب اخويا البولا وينعاد عليك الايام بخير يارب"
+ },
+ {
+   "academic_id": 2420216,
+   "name": "أحمد صبحي محمد عبداللطيف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420217,
+   "name": "أحمد عاشور صلاح العزب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420218,
+   "name": "أحمد عبدالحليم أحمد عليق",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420219,
+   "name": "أحمد عدنان عبد النبي محمدي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420220,
+   "name": "أحمد عيد عبدالسلام عبدالعاطي مبروك",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420221,
+   "name": "أحمد فرج السيد السيد الأبيض",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420222,
+   "name": "أحمد فرج حمادة بسيوني حمادة",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420223,
+   "name": "أحمد محمد رجب السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420224,
+   "name": "أحمد محمد علي أبو الحمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420225,
+   "name": "أحمد محمد لطفي مبروك الناقوري",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420226,
+   "name": "أحمد محمد مصطفى درويش",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420227,
+   "name": "أحمد محمود علي الشلقامي الخطيب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420228,
+   "name": "أحمد مصطفى السيد خليل ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420229,
+   "name": "أحمد نبيل صالح مرسي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420230,
+   "name": "أحمد هاشم محمد هاشم ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420231,
+   "name": "أحمد هاني عبد المنعم عبد المقصود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420232,
+   "name": "أحمد ياسر ابو الخير ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420233,
+   "name": "أحمد ياسين علي مجد سالم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420234,
+   "name": "أحمد يحيى السيد شلبى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420235,
+   "name": "أدهم خالد ابراهيم بخيت حسين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420236,
+   "name": "أدهم محمد جلال فراج",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420237,
+   "name": "أروى منتصر عبد الجواد عيسوى موسى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420238,
+   "name": "أروى موسى محمد نبيه موسى الخولي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420239,
+   "name": "أسراء صابر علي محمد عمران",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420240,
+   "name": "أسماء إبراهيم ناجي إسماعيل الرميسي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420241,
+   "name": "أسماء فرج قاسم محارب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420242,
+   "name": "أسماء محمد إسماعيل شعبان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420243,
+   "name": "أسماء منصور أبو الفتوح احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420244,
+   "name": "ألاء إيهاب زكريا حامد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420245,
+   "name": "أمل قنديل عطيه قنديل محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420247,
+   "name": "أميرة أشرف عبد الحميد عبد الخالق شحاتة",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420248,
+   "name": "أميرة صبري محمد الشرقاوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420249,
+   "name": "أميرة نصر محمد السيد سنيور",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420250,
+   "name": "أميره رضا محمد موسي يونس",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420251,
+   "name": "أميره محمد محمد مرسى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420252,
+   "name": "أمينة عبدالله عبدالغني عبدالمولي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420253,
+   "name": "أندرو أنطون كامل بخيت",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420254,
+   "name": "أنس تامر شعبان علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420255,
+   "name": "أنس محمد أحمد خميس",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420256,
+   "name": "أيه سيد احمد رمضان سيداحمد نورالدين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420257,
+   "name": "أيه محمد ابراهيم سالم محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420258,
+   "name": "آدم خالد محمود محمد علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420259,
+   "name": "آلاء السيد عبد الحميد عبد الحليم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420260,
+   "name": "آلاء إبراهيم سعد عبد القادر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420261,
+   "name": "آلاء أشرف سيداحمد على زوين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420262,
+   "name": "آلاء حسن سعد أبو خديجة",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420263,
+   "name": "آلاء سمير مطاوع محمد احمد رشوان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420264,
+   "name": "آلاء محمد محمد عبدالرارزق شقيطه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420265,
+   "name": "آلاء مسعد مسعد محمد السكري",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420266,
+   "name": "آمنة كمال محمد احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420267,
+   "name": "آية شريف سعد محمد أبو حلو",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420268,
+   "name": "آيه عماد محروس محمد",
+   "customMessage": "عشان انتي شخص مميز عن بقية الدفعة حبيت اكتبلك انا بنفسي كل سنة وانتي طيبة يا ايه وينعاد عليكي الايام بخير يارب"
+ },
+ {
+   "academic_id": 2420269,
+   "name": "آيه ياسر السيد السيد البندقلي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420270,
+   "name": "باسم ايمن ابراهيم ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420271,
+   "name": "باسم حمدي جوهر حامد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420272,
+   "name": "باسم محمد كامل محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420273,
+   "name": "براء محمود محمد محمد عاشور",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420274,
+   "name": "برديس علي فوزى محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420275,
+   "name": "بسمة شعبان فرج علي علم الدين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420276,
+   "name": "بسملة أشرف رمضان إبراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420277,
+   "name": "بسملة أيمن الشحات احمد الهواري",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420278,
+   "name": "بسملة عبدالنبي السيد غازي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420279,
+   "name": "بسمله اسلام عبدالله سلام",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420280,
+   "name": "بسمله الصافي علي حسن عبدربه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420281,
+   "name": "بسمله أنور محمد محمد السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420282,
+   "name": "بسمله طارق ابراهيم محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420283,
+   "name": "بسمله عبد القادر محمد عبد القادر زيدان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420284,
+   "name": "بسمله محمد عبد الرحمن حسن خليل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420285,
+   "name": "بسمله نبيل علي السعيد خنيفر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420286,
+   "name": "بسمه كريم مراجي موسي العوامي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420287,
+   "name": "بسنت باسم محمد أحمد محمود السلماوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420289,
+   "name": "بسنت عبدالله محمد ابراهيم صديق",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420290,
+   "name": "بسنت محمد محمد زيدان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420292,
+   "name": "بلال عمرو محمود لطفي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420293,
+   "name": "بلال محمد عبدالقادر مصطفى اسماعيل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420294,
+   "name": "بلال محمد عبدالله عبدالمولي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420295,
+   "name": "بلال محمد محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420296,
+   "name": "بلال يحيي حسين عبده محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420297,
+   "name": "بلقيس جمال مصطفي عبد الحميد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420298,
+   "name": "بيشوي عماد جريس منهري جريس",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420299,
+   "name": "بيلاجيا علاء عزت شاكر بشاي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420300,
+   "name": "تسنيم أشرف محمود عبد الفتاح",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420301,
+   "name": "تسنيم جمال عبد المقصود موسي كريم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420302,
+   "name": "تسنيم محمد شوقى فهمى عبداللطيف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420303,
+   "name": "تهاني حمدي على هنداوي حامد سعد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420304,
+   "name": "توماس سعيد عبد النور حنا",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420305,
+   "name": "ثريا أشرف نبيه أحمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420306,
+   "name": "جابر ابراهيم جابر ابراهيم جاد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420307,
+   "name": "جاسر محمد حسن ابو زيد منصور",
+   "customMessage": "عشان انت شخص مميز عن بقية الدفعة حبيت اكتبلك انا بنفسي كل سنة وانت طيب اخويا جاسر وينعاد عليك الايام بخير يارب"
+ },
+ {
+   "academic_id": 2420308,
+   "name": "جانا هشام سيد احمد سيد احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420309,
+   "name": "جبريل روقه عبد السلام حويج",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420310,
+   "name": "جمال عبدالناصر عبدالنبي ناصر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420311,
+   "name": "جمانه عمرو عبدالكريم رشاد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420312,
+   "name": "جنا اسماعيل عبد المنعم عطيه علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420313,
+   "name": "جنا محروس سعيد محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420314,
+   "name": "جنا ناصر السيد عباس الحضري",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420315,
+   "name": "جنه عبد الحليم محمد حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420316,
+   "name": "جنى اشرف محمود محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420317,
+   "name": "جنى رجب عبد المنعم عرفه محمد المصري",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420318,
+   "name": "جنى شاكر السيد شاكر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420320,
+   "name": "جنى محمد جمعه محمد ابراهيم عبدالجواد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420321,
+   "name": "جنى محمد حسن علي محمد علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420322,
+   "name": "جنى محمود شحاته محمد حسين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420323,
+   "name": "جنى ياسر محمود محمد علي الجندي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420324,
+   "name": "جني طارق عديسي طه حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420325,
+   "name": "جنى مازن محمد فتحي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420327,
+   "name": "جهاد رضا رمزى محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420328,
+   "name": "جهاد محمود محمد عبدالله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420329,
+   "name": "جود هشام السيد عبدالله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420330,
+   "name": "جودى سامى رجب على عرفه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420333,
+   "name": "جون هاني وليم اسكندر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420334,
+   "name": "جيداء محمد جابر سالم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420335,
+   "name": "چني رضا محمود محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420336,
+   "name": "حاتم محمد عبد العزيز محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420337,
+   "name": "حازم احمد ياسين عبده",
+   "customMessage": "عشان انت شخص مميز عن بقية الدفعة حبيت اكتبلك انا بنفسي كل سنة وانت طيب اخويا حازم وينعاد عليك الايام بخير يارب ويديم لمتنا مع بعض "
+ },
+ {
+   "academic_id": 2420338,
+   "name": "حازم إبراهيم أحمد محمد الاصور",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420339,
+   "name": "حازم خالد فتحي الجمال",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420340,
+   "name": "حازم عزمي رمضان شعبان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420341,
+   "name": "حازم محمود السيد ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420342,
+   "name": "حبيبة ابراهيم محمد رمضان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420343,
+   "name": "حبيبة صابر فرج حامد مراغة",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420344,
+   "name": "حبيبة محمد لطفى عبدالهادي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420345,
+   "name": "حبيبه ابراهيم محمود رمضان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420346,
+   "name": "حبيبه احمد منشاوى عبد المقصود جمعه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420347,
+   "name": "حبيبه اسماعيل فرج إسماعيل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420349,
+   "name": "حبيبه ايهاب حسن محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420350,
+   "name": "حبيبه حسام عبدالغني عبدالفتاح",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420351,
+   "name": "حبيبه خالد عبدالعزيز عبدالفتاح عبداللاه العبد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420353,
+   "name": "حبيبه عبد الفتاح ابراهيم طه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420354,
+   "name": "حبيبه علاء على محمد ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420355,
+   "name": "حبيبه علاء محمد محمد ماضي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420356,
+   "name": "حبيبه محمد حامد عبدالله فضل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420357,
+   "name": "حبيبه محمد شعبان قويه السعدي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420358,
+   "name": "حبيبه محمد عبدالجواد محمد عبدالجواد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420359,
+   "name": "حبيبه محمد محمد على فلاح",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420360,
+   "name": "حبيبه محمد محمود محمد السمني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420361,
+   "name": "حبيبه محمود احمد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420362,
+   "name": "حبيبه محمود عبدالمنعم علي عبدالمنعم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420363,
+   "name": "حبيبه محمود محروس محمود ابو عيشه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420364,
+   "name": "حبيبه موسى جمعه موسى الدياش",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420365,
+   "name": "حبيبه نشأت محمود عطيه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420366,
+   "name": "حبيبه وليد عبدالكريم عطا",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420367,
+   "name": "حبيبه وليد مصطفى أنور",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420368,
+   "name": "حبيبه يحى محمد احمد عطيه شكر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420369,
+   "name": "حسام اكرامي محمد محمد البسيوني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420370,
+   "name": "حسام عنتر حسن السيد",
+   "customMessage": "عشان انت شخص مميز عن بقية الدفعة حبيت اكتبلك انا بنفسي كل سنة وانت طيب اخويا حسام وينعاد عليك الايام بخير يارب"
+ },
+ {
+   "academic_id": 2420371,
+   "name": "حسام كارم رمضان بسيوني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420372,
+   "name": "حسن ايهاب حسن علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420373,
+   "name": "حسن أحمد محمد محمد احمد عويس",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420374,
+   "name": "حسن رمضان سليمان حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420375,
+   "name": "حسن عبد الله حسن الصاوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420376,
+   "name": "حسن محمد حسن السيد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420377,
+   "name": "حسن محمد حسن خميس محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420378,
+   "name": "حسن محمد حسن عبده",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420379,
+   "name": "حسن محمد محمد ابراهيم سعد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420380,
+   "name": "حسني محمد حسني محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420381,
+   "name": "حسين اسامه بدوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420382,
+   "name": "حسين السيد مساعد نصرالله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420383,
+   "name": "حسين محمد ابراهيم نصر بلال",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420384,
+   "name": "حماده جابر رجب مرسي احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420385,
+   "name": "حمدى أشرف عبد القادر موسى الهرش",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420386,
+   "name": "حنين احمد عصمت محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420387,
+   "name": "حنين حارس محروس علام عثمان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420388,
+   "name": "حنين حمدي عيد السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420389,
+   "name": "حنين رامي جلال عبد العزيز",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420390,
+   "name": "حنين سمير علي عيد علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420391,
+   "name": "حنين عادل عيد ابراهيم خليفه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420392,
+   "name": "حنين عبدالعزيز خميس",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420393,
+   "name": "حنين عبدالعظيم معروف عشري غيث",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420394,
+   "name": "حنين عبدالكريم محمود حسين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420395,
+   "name": "حنين عصام محمد عبدالراضي طه النجار",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420396,
+   "name": "حنين ماهر علي محمود محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420397,
+   "name": "حنين محمود حسن محمد ناصر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420398,
+   "name": "حنين محمود سعيد محمود محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420399,
+   "name": "حنين هاشم إسماعيل عبدالجليل مذاهيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420400,
+   "name": "حنين وليد عبد الكريم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420401,
+   "name": "حنين ياسر حسن تامر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420402,
+   "name": "خالد أيمن جلال مرسي نعيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420403,
+   "name": "خالد سمير محمد محمد جاد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420404,
+   "name": "خالد عبد العزيز فؤاد مكاوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420405,
+   "name": "خالد وليد عاطف منصور خليل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420406,
+   "name": "خطاب ناصر حسنين ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420407,
+   "name": "خليل محمد خليل ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420408,
+   "name": "داليا السعيد احمد سامي محمود لاشين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420409,
+   "name": "دعاء أحمد عبدالرحمن رجب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420410,
+   "name": "دعاء خميس عبدالسميع محمد الدسوقي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420411,
+   "name": "دعاء شريف مسعود احمد مصطفي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420412,
+   "name": "دعاء صلاح محمد ابراهيم محمد خطاب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420414,
+   "name": "دنيا احمد محمد عبدالرحمن كريم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420415,
+   "name": "دنيا الهادي علي علي المغبون",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420416,
+   "name": "دنيا ايمن مصطفي غالي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420417,
+   "name": "دنيا حميده ابراهيم حميده يوسف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420418,
+   "name": "دنيا علي محمود علي حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420419,
+   "name": "دنيا محمد احمد احمد الجماس",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420420,
+   "name": "دنيا محمد امين امين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420421,
+   "name": "دنيا محمد عرفه البرادعي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420422,
+   "name": "دنيا وائل السيد يوسف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420423,
+   "name": "دينا صلاح الشحات محمد عبدالعاطي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420424,
+   "name": "ذياد الاسد محمد عبده قاسم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420425,
+   "name": "راضي عباس عيد عباس حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420426,
+   "name": "رانيا بخيت عبدالمبدي فهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420427,
+   "name": "راوي محمد راوي محمد ابو خضره",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420428,
+   "name": "رباب حسام عبدالله احمد مصطفى المشطاوى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420429,
+   "name": "رجب عمرو رجب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420430,
+   "name": "رحاب رسلان سعد عبد اللطيف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420431,
+   "name": "رحمة أحمد عبد المنعم أحمد الاشقر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420433,
+   "name": "رحمة صلاح الهلالي ابوزيد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420435,
+   "name": "رحمة محمد عبدالسلام محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420436,
+   "name": "رحمه احمد حسن محمد مراد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420437,
+   "name": "رحمه حامد جابر حامد أحمد بدر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420438,
+   "name": "رحمه رجب عبد الغفار النجار",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420439,
+   "name": "رحمه شهاب احمد حمدون",
+   "customMessage": "عشان انتي شخص مميز عن بقية الدفعة حبيت اكتبلك انا بنفسي كل سنة وانتي طيبة يا رحمة وينعاد عليكي الايام بخير يارب وربنا يتمملك علي خير يارب والسنة الجاية تبقي في بيتك "
+ },
+ {
+   "academic_id": 2420440,
+   "name": "رحمه محمد حمدي عبد اللطيف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420441,
+   "name": "رحمه محمد طه السيد رمضان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420442,
+   "name": "رحمه محمد عبد المنعم محمد صبره",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420443,
+   "name": "رحمه مسعد السيد محمد سالم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420444,
+   "name": "رحمه مصطفي إسماعيل علي احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420445,
+   "name": "رحمه ياسر السيد محمد الشرقاوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420446,
+   "name": "رزق رضا عبد الواحد على جويده",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420447,
+   "name": "رفيدة محمد ابراهيم اسماعيل حشيش",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420448,
+   "name": "رقية سعيد محمد علي عامر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420450,
+   "name": "رقية علي عبدالراضي محمد حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420454,
+   "name": "رنا ابراهيم محمد عبد المنتصر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420455,
+   "name": "رنا سعد شعبان سالم شقيدف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420456,
+   "name": "رنا عبد السلام عبد المعطي اسماعيل الجنايني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420457,
+   "name": "رنا محمود محمد عبدالرحيم الخولي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420458,
+   "name": "رنا هلال عطيه بريك غيث",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420459,
+   "name": "روان احمد ذكي خليل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420460,
+   "name": "روان النوبي شحاته النوبي زيدان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420461,
+   "name": "روان إسماعيل عبد المنعم سلامه حسين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420462,
+   "name": "روان ثابت علي عمران",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420463,
+   "name": "روان رضا ابراهيم ظيفر محمد علام",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420464,
+   "name": "روان طارق عباس طلبه هنيدي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420465,
+   "name": "روان عبدالحميد جاد الرب نمر على احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420466,
+   "name": "روان علوان شحاته عبد الحق",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420467,
+   "name": "روان عمرو السيد رجب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420468,
+   "name": "روان كامل فراج عبد الكريم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420469,
+   "name": "روان مجدي منصور السعدي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420470,
+   "name": "روان محمد حسن السيد معرف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420471,
+   "name": "روان محمد عبد الرازق محمد غره",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420472,
+   "name": "روان محمود محمد السيد حسنين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420473,
+   "name": "روان محمود محمد عبدالمجيد الشراكي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420474,
+   "name": "روان وسام شكري شعبان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420475,
+   "name": "روجينا منير سعيد بخيت معوض",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420476,
+   "name": "روزان وحيد ابرهيم السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420478,
+   "name": "روضة ناصر الدين عبد الرحمن محمد مرسي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420479,
+   "name": "روضه حماده محمد عبد الحي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420480,
+   "name": "روضه محمود نجاح محمود احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420481,
+   "name": "روفيده علي سعد إبراهيم أبوسعده",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420482,
+   "name": "روماني بشاي فاروق بشاي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420483,
+   "name": "روندا محمد جابر محمد جمعه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420484,
+   "name": "رويدا ابراهيم عبد الرحمن عبد الهادي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420485,
+   "name": "رويدا ايمن عطيه ابو شعيشع على",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420486,
+   "name": "رويدا مصطفي عبد الستار فرج الشناوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420487,
+   "name": "رويده هيثم محمد عبدالعاطى بكر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420488,
+   "name": "رياض محمد فوزي البراوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420489,
+   "name": "ريتاج جابر احمد ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420491,
+   "name": "ريم بلال سعيد عبدالسميع عبدالله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420492,
+   "name": "ريهام محمود اسماعيل ابو الخير مصطفى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420493,
+   "name": "زهراء وائل علي رمضان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420494,
+   "name": "زياد ابراهيم سيد عبدالرحمن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420495,
+   "name": "زياد احمد عبد الحميد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420497,
+   "name": "زياد احمد محمد حجاج",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420498,
+   "name": "زياد اشرف رمضان علي البنا",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420499,
+   "name": "زياد انور محمد حرب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420500,
+   "name": "زياد رمضان شحاته محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420501,
+   "name": "زياد سامح محمد عبد العزيز",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420502,
+   "name": "زياد سامى يوسف حسن هلالى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420503,
+   "name": "زياد طارق الغنيمي عبد الحميد يحي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420504,
+   "name": "زياد طارق عبدالحليم محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420505,
+   "name": "زياد طارق محمود حسين محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420506,
+   "name": "زياد طارق محمود محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420507,
+   "name": "زياد عبد البديع عبد العزيز عبد السلام",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420509,
+   "name": "زياد عمرو عوض مصطفي جودة",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420510,
+   "name": "زياد مجدي محمد جمال سليمان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420511,
+   "name": "زياد محمد احمد غمري",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420513,
+   "name": "زياد هلال آلدين محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420514,
+   "name": "زياد وائل سعيد علي يونس",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420515,
+   "name": "زين الدين ابراهيم خلف رشوان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420516,
+   "name": "زينب السيد تمام محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420517,
+   "name": "زينب محمد علي فاضل محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420518,
+   "name": "ساجد احمد فوزي السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420520,
+   "name": "سارة السعيد عبد الوهاب احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420521,
+   "name": "ساره احمد مرسى الرشيدى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420522,
+   "name": "ساره رمضان مهيوب عبد المولى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420523,
+   "name": "ساره سعد احمد حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420524,
+   "name": "ساره صبحي السيد ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420525,
+   "name": "ساره طارق محمد احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420526,
+   "name": "ساره عصام عبدالحميد حسين محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420527,
+   "name": "ساره علي يوسف ضيف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420528,
+   "name": "ساره مجدي حسن رزق محمد جوهر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420529,
+   "name": "سالم محمد عبد النبي محمد صالح",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420530,
+   "name": "سامح جلال راشد راشد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420531,
+   "name": "ساندرا مجدي بطرس ميخائيل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420532,
+   "name": "سعاد عصام منصور محمد عبد الحميد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420533,
+   "name": "سعاد عطيه عبد الحميد عوض ابوعيسى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420534,
+   "name": "سعد السيد سعد السيد سلمان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420535,
+   "name": "سعد عبد العاطي محمود كرم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420536,
+   "name": "سعد نعيم سعد محمد يوسف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420537,
+   "name": "سعيدة عبد العاطي ابراهيم عبد المعطي السعداوى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420539,
+   "name": "سلسبيلا تامر كمال محمد السيد حموده",
+   "customMessage": "عشان انتي شخص مميز عن بقية الدفعة حبيت اكتبلك انا بنفسي كل سنة وانتي طيبة يا سلسبيلا وينعاد عليكي الايام بخير يارب"
+ },
+ {
+   "academic_id": 2420540,
+   "name": "سلمى محمد سامى محمود عبدالرحمن",
+   "customMessage": "عشان انتي شخص مميز عن بقية الدفعة حبيت اكتبلك انا بنفسي كل سنة وانتي طيبة يا سلمي وينعاد عليكي الايام بخير يارب"
+ },
+ {
+   "academic_id": 2420541,
+   "name": "سلمي ايمن احمد عبد المولي علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420542,
+   "name": "سلمي هاني فواد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420543,
+   "name": "سلمي وليد عوض",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420544,
+   "name": "سما رمضان يونس محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420545,
+   "name": "سما محمد زكريا السيد عطيه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420546,
+   "name": "سما ولاء ثروت يوسف مصطفى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420547,
+   "name": "سماح أنور فايز إبراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420548,
+   "name": "سماح صبرى أحمد محمد أبوعلامه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420549,
+   "name": "سماح محمد عطية محمد الجمل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420550,
+   "name": "سمر محمود عبد المحسن ناجي علي عبد العاطي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420551,
+   "name": "سمية عبدالعزيز محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420553,
+   "name": "سميحه حمدي عبدالعزيز عبد الصمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420554,
+   "name": "سمير سامح سمير محسن البرعي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420555,
+   "name": "سنا جمال عبد المقصود موسي كريم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420556,
+   "name": "سندس سالم محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420557,
+   "name": "سندس هشام مراد علي ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420558,
+   "name": "سهير محمد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420559,
+   "name": "سهيلة صالح جويزي صالح جويزي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420560,
+   "name": "سهيله عبد الستار علي منتصر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420561,
+   "name": "سهيله على احمد اسماعيل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420563,
+   "name": "سومه فهمي عبدالحميد عبد العزيز عبد المالك",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420564,
+   "name": "سيد وجيه سيد احمد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420565,
+   "name": "سيف الدين اسلام عبدالعزيز محمدي محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420566,
+   "name": "سيف الدين ايمن علي احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420567,
+   "name": "سيف الدين عبدالحميد بدر محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420568,
+   "name": "سيف الدين علاء السيد عبد اللطيف حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420570,
+   "name": "سيف الله محمد ابراهيم عبد الباسط",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420571,
+   "name": "سيف محمد فتحي عبد اللطيف حافظ",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420572,
+   "name": "سيف محمد ممدوح ابراهيم غازي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420573,
+   "name": "سيف وائل فاضل ابراهيم شعير",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420574,
+   "name": "شادي سعيد عبدالحميد مصطفي النجار",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420575,
+   "name": "شادي عصام شاكر عبد المتجلي عبد المقصود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420576,
+   "name": "شاهنده صبري عبدالمنعم سعد ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420577,
+   "name": "شروق أحمد صبحي حسن محمد ابو إسماعيل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420578,
+   "name": "شروق سمير سالم أحمد البهجي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420579,
+   "name": "شروق عبدالرؤوف سالم عكاشه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420580,
+   "name": "شروق عبدالله احمد محمد عبدالواحد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420581,
+   "name": "شريف اشرف حسني عبدالرحمن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420582,
+   "name": "شريف محمد ابراهيم خلف احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420583,
+   "name": "شريف محمود مرسي حسين السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420584,
+   "name": "شرين بدر محمد علي ابو عسل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420585,
+   "name": "شرين رائد السيد حجازي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420586,
+   "name": "شمس عبدالله محمد عبدالهادي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420587,
+   "name": "شهاب الدين رمضان الشحات علام محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420589,
+   "name": "شهاب محمد سعيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420590,
+   "name": "شهد ابراهيم محمد يوسف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420591,
+   "name": "شهد ابو بكر كامل محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420592,
+   "name": "شهد اشرف السيد محمود الشامي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420593,
+   "name": "شهد السيد ياقوت ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420594,
+   "name": "شهد أحمد علي احمد الحوفي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420595,
+   "name": "شهد بدران عرفان ابراهيم عبدالنبي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420596,
+   "name": "شهد جابر عبد الحميد ابراهيم عبد الحميد الفيومي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420597,
+   "name": "شهد رضا محمد عبدالحليم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420598,
+   "name": "شهد سامى جاد الكريم رضوان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420599,
+   "name": "شهد سعد عبدالعزيز سعد عبدالله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420600,
+   "name": "شهد سعيد احمد محمد علام",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420601,
+   "name": "شهد شعبان عبد الحميد علي سلام",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420602,
+   "name": "شهد صلاح عبد القادر عبد العزيز",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420603,
+   "name": "شهد طارىء محمد عبدالله حرب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420604,
+   "name": "شهد عبد العزيز يوسف عبدالعزيز احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420605,
+   "name": "شهد عبدالرحمن محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420606,
+   "name": "شهد عطيه محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420607,
+   "name": "شهد على محمود احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420608,
+   "name": "شهد عمر عبدالرازق سلمان خرابيش",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420609,
+   "name": "شهد فتح الله السيد بسيوني محسب",
+   "customMessage": "عشان انتي شخص مميز عن بقية الدفعة حبيت اكتبلك انا بنفسي كل سنة وانتي طيبة يا شوش وينعاد عليكي الايام بخير يارب انتي علي ياسي 😂😂"
+ },
+ {
+   "academic_id": 2420610,
+   "name": "شهد محمد عبد الصمد يس",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420611,
+   "name": "شهد محمد محمود زايد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420612,
+   "name": "شهد محمود محمد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420613,
+   "name": "شهد مدحت فؤاد اسماعيل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420614,
+   "name": "شهد مصطفى حسين محمد عبدالله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420615,
+   "name": "شهد ممدوح عبد الفتاح إسماعيل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420616,
+   "name": "شهد يسري ابراهيم محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420617,
+   "name": "شوق منصور كاتب اسماعيل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420618,
+   "name": "شيماء اشرف علي محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420619,
+   "name": "شيماء خميس عبد المنعم محمد عبداللاه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420620,
+   "name": "شيماء راضي حمد عبد الجليل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420621,
+   "name": "شيماء سامح محمود محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420622,
+   "name": "شيماء سعيد شحاته عبده ابو عطيه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420623,
+   "name": "شيماء سعيد صالح الصاوى اسماعيل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420624,
+   "name": "شيماء على محمد على جبر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420625,
+   "name": "شيماء عوض عبدالحميد السيد ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420626,
+   "name": "شيماء محمد احمد علي حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420627,
+   "name": "شيماء ورداني عبدالحفيظ السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420628,
+   "name": "صالح احمد صالح خليل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420629,
+   "name": "صالح محروس احمد السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420631,
+   "name": "صالح محمد عبدالحميد عبدالحميد الطلاميسى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420632,
+   "name": "صباح السيد بدوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420633,
+   "name": "صباح السيد حميد حامد",
+   "customMessage": "عشان انتي شخص مميز عن بقية الدفعة حبيت اكتبلك انا بنفسي كل سنة وانتي طيبة يا صباح وينعاد عليكي الايام بخير يارب وربنا يتمملك علي خير انتي وابراهيم والسنة الجاية اشوفكم في بيتكم عشان مشوار المنصورة طلع بعيد اوي 😂😂"
+ },
+ {
+   "academic_id": 2420634,
+   "name": "صبري إسماعيل إسماعيل العبد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420635,
+   "name": "صفاء جمعه شوقي اليماني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420636,
+   "name": "صلاح سعيد عبد الرازق حميده عبد السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420637,
+   "name": "ضحى حلمى عبد الرحمن محمد عمر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420638,
+   "name": "ضحى ناجي عثمان عبد الواحد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420639,
+   "name": "ضحي كامل هاشم ابو زيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420640,
+   "name": "ضياء عبيد محمد عبيد كساب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420641,
+   "name": "ضياء محمد امام عبد العزيز امام مصطفي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420643,
+   "name": "طارق حسام الدين بكر محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420644,
+   "name": "طه محمود طه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420645,
+   "name": "طه مصطفى محمد السيد عمران",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420646,
+   "name": "عادل محمد محمد دياب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420647,
+   "name": "عادل محمود جاب الله عبد ربه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420648,
+   "name": "عاطف عبده اسماعيل محمد",
+   "customMessage": "عشان انت شخص مميز عن بقية الدفعة حبيت اكتبلك انا بنفسي كل سنة وانت طيب اخويا عطشوفيي وينعاد عليك الايام بخير يارب والحب جاني جاني 😂😂😂"
+ },
+ {
+   "academic_id": 2420650,
+   "name": "عاطف محمد خليل اسماعيل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420651,
+   "name": "عبد التواب عبد الحميد عبد التواب محمد عبد التواب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420653,
+   "name": "عبد الرحمن احمد رجب شعبان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420654,
+   "name": "عبد الرحمن احمد سعيد احمد شوق",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420656,
+   "name": "عبد الرحمن احمد نصر حميدو",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420657,
+   "name": "عبد الرحمن اسامه احمد راضي همام",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420658,
+   "name": "عبد الرحمن السيد احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420660,
+   "name": "عبد الرحمن السيد عبدالباسط قاسم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420661,
+   "name": "عبد الرحمن السيد فكري عطية محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420664,
+   "name": "عبد الرحمن سلامه فرج عبد السلام المليح",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420666,
+   "name": "عبد الرحمن علي مصطفي محمد محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420667,
+   "name": "عبد الرحمن عواد مناع مهلهل عبد الرازق",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420668,
+   "name": "عبد الرحمن محمد ابراهيم على زايد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420670,
+   "name": "عبد الرحمن محمد سيد أحمد علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420671,
+   "name": "عبد الرحمن محمد عوض سليم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420672,
+   "name": "عبد الرحمن محمد محمود ابو زيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420674,
+   "name": "عبد الرحمن هشام محفوظ بسيوني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420675,
+   "name": "عبد الرحمن ياسر صابر محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420676,
+   "name": "عبد الفتاح محمد عبد الفتاح يوسف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420677,
+   "name": "عبد الله احمد عبد المنعم محمد صالح",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420679,
+   "name": "عبد الله مصطفي جمعه عزيزي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420680,
+   "name": "عبد الله وائل محمد علي عطالله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420682,
+   "name": "عبد الوكيل منصور عبد الوكيل سليمان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420683,
+   "name": "عبدالجواد صبري عبدالجواد فتح الله حشيش",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420684,
+   "name": "عبدالحميد جمال محمد عبدالحميد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420685,
+   "name": "عبدالرحمن احمد ابراهيم سليمان عمار",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420686,
+   "name": "عبدالرحمن احمد جابر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420689,
+   "name": "عبدالرحمن احمد نبوي محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420690,
+   "name": "عبدالرحمن اشرف ابراهيم احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420691,
+   "name": "عبدالرحمن اشرف عبدالحق مصطفي محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420692,
+   "name": "عبدالرحمن السيد ابراهيم حامد ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420693,
+   "name": "عبدالرحمن ايهاب سعيد عبد القادر يعقوب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420694,
+   "name": "عبدالرحمن أحمد عبدالرحمن عمري",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420696,
+   "name": "عبدالرحمن حسام الدين مصطفي محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420697,
+   "name": "عبدالرحمن حسن فاهم",
+   "customMessage": "عشان انت شخص مميز عن بقية الدفعة حبيت اكتبلك انا بنفسي كل سنة وانت طيب اخويا ابودا وينعاد عليك الايام بخير يارب وربنا يديم لمتنا ان شاء الله "
+ },
+ {
+   "academic_id": 2420698,
+   "name": "عبدالرحمن حسني عوض محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420699,
+   "name": "عبدالرحمن حسين محمد صبري",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420700,
+   "name": "عبدالرحمن حمدى على عبدالعزيز عبدالسلام",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420701,
+   "name": "عبدالرحمن خليل السيد علي حسن ابو يوسف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420702,
+   "name": "عبدالرحمن رضا طلبه عبدالسلام طلبه شاهين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420703,
+   "name": "عبدالرحمن زكريا محمد خميس حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420704,
+   "name": "عبدالرحمن سالم منصور عوض عمران",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420705,
+   "name": "عبدالرحمن سامح حسن احمد بيومي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420706,
+   "name": "عبدالرحمن سعيد زكي عوض",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420707,
+   "name": "عبدالرحمن شحاته بدوي عبدالحكيم محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420708,
+   "name": "عبدالرحمن طارق محمد صديق",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420709,
+   "name": "عبدالرحمن عادل الحسينى قطب زويل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420711,
+   "name": "عبدالرحمن عادل محمد محمود السعدني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420712,
+   "name": "عبدالرحمن عاطف عبدالفتاح محمد النجار",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420713,
+   "name": "عبدالرحمن عاطف محمد علي ناجي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420714,
+   "name": "عبدالرحمن علي ياقوت السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420715,
+   "name": "عبدالرحمن عمرو عبده ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420716,
+   "name": "عبدالرحمن فتحي متولي عبدالحميد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420717,
+   "name": "عبدالرحمن فكري عيد سالم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420718,
+   "name": "عبدالرحمن محمد احمد عبداللطيف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420719,
+   "name": "عبدالرحمن محمد خلف عبدالنبي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420720,
+   "name": "عبدالرحمن محمد صبري محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420721,
+   "name": "عبدالرحمن محمد طلعت ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420723,
+   "name": "عبدالرحمن محمد عبدالحي يوسف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420724,
+   "name": "عبدالرحمن محمد عبدالمنعم احمد حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420725,
+   "name": "عبدالرحمن محمد علام",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420726,
+   "name": "عبدالرحمن محمد فؤاد حامد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420727,
+   "name": "عبدالرحمن محمد لطفي محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420728,
+   "name": "عبدالرحمن محمد محمد حسان عبدالمجيد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420730,
+   "name": "عبدالرحمن محمد يوسف محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420731,
+   "name": "عبدالرحمن محمود محفوظ عبدالغني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420732,
+   "name": "عبدالرحمن محمود مصطفي مجاهد خلاف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420733,
+   "name": "عبدالرحمن مدحت عباس احمد العسران",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420734,
+   "name": "عبدالرحمن مسعود موسى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420735,
+   "name": "عبدالرحمن مصطفى عبدالجيد عبدالفتاح",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420736,
+   "name": "عبدالرحمن مصطفي حجازي الشرقاوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420737,
+   "name": "عبدالرحمن ناصر حمدي محمد عصفور",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420738,
+   "name": "عبدالرحمن هاني سليمان محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420739,
+   "name": "عبدالرحمن هشام السيد محمد احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420741,
+   "name": "عبدالرحمن وائل عبد الرحمن مجاهد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420742,
+   "name": "عبدالرحمن ياسر فوده شبل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420743,
+   "name": "عبدالستار ماضي عبدالستار عبدالسلام",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420744,
+   "name": "عبدالعزيز شعبان عبد العزيز عبد المقصود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420745,
+   "name": "عبدالعزيز طارق عبدالعزيز الغنام",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420746,
+   "name": "عبدالعزيز محمود عبدالعزيز صالح",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420747,
+   "name": "عبدالغني إسماعيل عبدالغني إسماعيل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420748,
+   "name": "عبدالفتاح محمد محمد حجازي ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420749,
+   "name": "عبدالله اشرف السيد السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420750,
+   "name": "عبدالله حسني عبد المنعم محمد البهنساوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420751,
+   "name": "عبدالله خميس على عبدالطيف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420752,
+   "name": "عبدالله سعيد محمد عبدالحميد احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420753,
+   "name": "عبدالله سمير بشير عبد الصمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420754,
+   "name": "عبدالله صبحي السيد عبد الغني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420755,
+   "name": "عبدالله عبدالرحمن صابر منشاوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420756,
+   "name": "عبدالله عثمان احمد احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420757,
+   "name": "عبدالله علي ابوالعنين الرفاعي عبدالجواد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420760,
+   "name": "عبدالله محمد أحمد عبدالعاطي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420761,
+   "name": "عبدالله محمد رمضان محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420762,
+   "name": "عبدالله محمد عادل علي حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420764,
+   "name": "عبدالله محمد عبدالعظيم عبدالمجيد قطب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420765,
+   "name": "عبدالله محمد عبدالله سيد احمد المغربى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420766,
+   "name": "عبدالله محمد علي حسن علي خليل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420767,
+   "name": "عبدالله محمد فؤاد فتحي مناع",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420768,
+   "name": "عبدالله محمود علي نعمان علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420769,
+   "name": "عبدالله مدحت حسن محمد محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420770,
+   "name": "عبدالله مصطفى عبدالامام علي حامد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420771,
+   "name": "عبدالله مصطفي علي عبدالله علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420773,
+   "name": "عبدالمجيد صابر عبدالمجيد محمد على",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420774,
+   "name": "عبدالمنعم صابر عبدالمنعم موسي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420775,
+   "name": "عبدالمنعم يوسف عبدالونيس يوسف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420776,
+   "name": "عبده عبد الحليم عبده احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420777,
+   "name": "عز الدين محمود نور الدين محمد ابو موسي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420778,
+   "name": "عزت محمد عزت محمد علي السنجيدي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420779,
+   "name": "عزه عيد احمد احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420780,
+   "name": "عصام عبدالمنعم غنيم غنيم محمد لولو",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420781,
+   "name": "عصام محمد عبد المعبود محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420782,
+   "name": "عفت خالد ابراهيم السيد اسماعيل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420784,
+   "name": "علاء الدين وليد محمود عبد الغفار صقر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420786,
+   "name": "على عبد القادر صالح عوض",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420787,
+   "name": "على محمد عبد الجواد رزق",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420789,
+   "name": "على محمد نبيه التهامى خطاب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420790,
+   "name": "علي احمد محمد ابراهيم الديب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420791,
+   "name": "علي اشرف حسني فتحي علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420792,
+   "name": "علي الدين محمد جابر محمد بدوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420793,
+   "name": "علي السيد هاشم عبدالعال علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420794,
+   "name": "علي امين شفيق امين عتيق",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420795,
+   "name": "علي انور علي احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420796,
+   "name": "علي أيمن علي عبد الحميد عبده",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420797,
+   "name": "علي حسن علي عبد الجليل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420798,
+   "name": "علي خالد علي عبدالجواد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420799,
+   "name": "علي ربيع بسيوني مصطفي نصر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420800,
+   "name": "علي سعد علي محمد علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420801,
+   "name": "علي عبدالغفار محمد عبدالغفار الجمل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420802,
+   "name": "علي علي نظير محمد عابدين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420803,
+   "name": "علي محمد عبدالسلام محمد احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420804,
+   "name": "علي محمود علي جعفر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420805,
+   "name": "علي هشام سعد عبد الباعث",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420807,
+   "name": "علياء كامل عبدالسلام كامل ابوطويله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420808,
+   "name": "علياء محمد سعد محمد كشك",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420809,
+   "name": "عماد الدين علي كرم علي سعيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420810,
+   "name": "عماد صافي خميس مجيد عيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420811,
+   "name": "عمار عطيه حسن عبد بركات",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420812,
+   "name": "عمار محمد محمود محمد ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420813,
+   "name": "عمار ياسر احمد محمد لحيسه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420814,
+   "name": "عمر ابراهيم عبد القادر محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420815,
+   "name": "عمر احمد توفيق احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420816,
+   "name": "عمر احمد خميس محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420817,
+   "name": "عمر السيد إبراهيم مرزوق عبد الوهاب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420818,
+   "name": "عمر السيد عبد الجابر عفيفي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420819,
+   "name": "عمر السيد عبد الرؤف السيد سليم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420820,
+   "name": "عمر السيد محمد عبد اللطيف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420821,
+   "name": "عمر تامر رمزي خليل محمد علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420822,
+   "name": "عمر حاتم محمد السيد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420823,
+   "name": "عمر حسن حسين ذكي على مهاود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420824,
+   "name": "عمر خالد احمد حسين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420825,
+   "name": "عمر خالد محمد علي شحاته",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420826,
+   "name": "عمر رضا عبد الحميد حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420827,
+   "name": "عمر رمضان فتحي صالح",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420828,
+   "name": "عمر سامح حسن محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420829,
+   "name": "عمر سامي محمود احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420830,
+   "name": "عمر طارق عبد المحسن محمد خلف الله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420832,
+   "name": "عمر عبد الغني محمد عبد الغني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420833,
+   "name": "عمر عماد الدين على عبدالقادر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420834,
+   "name": "عمر عوض عبد الحليم عبد العال ابو زيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420835,
+   "name": "عمر محمد ابراهيم عبداللطيف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420836,
+   "name": "عمر محمد احمد خضر السيد خضر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420837,
+   "name": "عمر محمد حامد عبد الفتاح محمد المنوفي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420838,
+   "name": "عمر محمد رشاد موسى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420839,
+   "name": "عمر محمد رشدي محمد السيد ابو المكارم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420840,
+   "name": "عمر محمد عبدالعال محمود الذهبي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420841,
+   "name": "عمر محمد عبده مصطفى محمد سعد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420842,
+   "name": "عمر محمد عمر حبشي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420843,
+   "name": "عمر محمد مصطفى محمد السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420844,
+   "name": "عمر ممدوح عمر عبد الغني عبد المجيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420845,
+   "name": "عمر ممدوح محمود عمر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420846,
+   "name": "عمر منصور كاتب اسماعيل قاسم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420847,
+   "name": "عمر هاني جمال الدين حسن عوض",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420848,
+   "name": "عمر وجيه عبد المنعم غازي حسن فوده",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420849,
+   "name": "عمرو السيد رمضان السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420850,
+   "name": "عمرو خالد ابراهيم مصطفى عمر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420851,
+   "name": "عمرو خالد السيد موسي علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420852,
+   "name": "عمرو خالد عبدالعزيز حسين عبدالله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420853,
+   "name": "عمرو خيري محمد عبدالرؤف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420854,
+   "name": "عمرو زكي محمد زكي حواش",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420855,
+   "name": "عمرو صالح توفيق علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420856,
+   "name": "عمرو صبحى حامد محمود محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420857,
+   "name": "عمرو علاء عبدالمنعم كمال البيلي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420858,
+   "name": "عمرو فايز عبد الحميد ابو حفناوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420859,
+   "name": "عمرو ماجد السيد بدري",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420860,
+   "name": "عمرو محمد ابراهيم محمد طه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420861,
+   "name": "عمرو محمد بسيونى على",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420862,
+   "name": "عمرو محمد عبد المجيد عبد القادر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420863,
+   "name": "عمرو محمد فتحي عباس",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420864,
+   "name": "عمرو ياسر اسماعيل محمد يونس",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420865,
+   "name": "غادة شعبان الساعدي محمد مسعود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420866,
+   "name": "غاده احمد سعيد فرج ابوشهبه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420868,
+   "name": "فادي رافت فؤاد فهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420869,
+   "name": "فادي وائل ممدوح السيد علي الشناوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420870,
+   "name": "فادي يوسف عزت شاكر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420871,
+   "name": "فارس اكرم محمد طه احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420872,
+   "name": "فارس السيد السيد علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420873,
+   "name": "فارس السيد طاهر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420874,
+   "name": "فارس حازم رضا احمد درغام",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420875,
+   "name": "فارس عماد عبد الفتاح عبد الرحمن الفرارجي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420876,
+   "name": "فارس محمد سيد فرغلي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420877,
+   "name": "فارس محمد كمال محمد عبد الحميد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420878,
+   "name": "فارس محمد محمد محمد سلامة",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420879,
+   "name": "فارس محمود فتحي الصباغ",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420880,
+   "name": "فارس مصطفى دهب محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420881,
+   "name": "فاطمة أشرف عبد الفتاح فرج مبروك",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420882,
+   "name": "فاطمة حسن احمد حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420883,
+   "name": "فاطمة خالد محمد عادل عبدالغنى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420884,
+   "name": "فاطمة رمضان سيد احمد امين ادم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420885,
+   "name": "فاطمة صبري عبد الله محمد محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420886,
+   "name": "فاطمه الزهراء زكريا عباس تكرون ادم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420887,
+   "name": "فاطمه الزهراء علي احمد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420888,
+   "name": "فاطمه أشرف حنفي محمود سعد الصباغ",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420890,
+   "name": "فاطمه سعد محمد سعد الخولي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420891,
+   "name": "فاطمه شاكر فرج مسعود عباس",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420892,
+   "name": "فاطمه عبدالناصر حسن رفاعي القزاز",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420893,
+   "name": "فاطمه عرفه مبروك جاب الله محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420894,
+   "name": "فاطمه فاروق حسن محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420895,
+   "name": "فاطمه محمود عبد الحميد علام ابو العنين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420896,
+   "name": "فايزه عصام شحاته محمد شحاته",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420897,
+   "name": "فتحى جمعه مبروك محمد ابوالعنين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420898,
+   "name": "فتحي محمد فتحي محمد رمضان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420899,
+   "name": "فرح ابراهيم عبدالحميد ابراهيم السيد عماره",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420901,
+   "name": "فرح محمود حسن رسلان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420902,
+   "name": "فرحة سعيد محمد ابراهيم المسيري",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420903,
+   "name": "فرحة صلاح محمد السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420904,
+   "name": "فرحه ابراهيم عبدالباقي عبدالفتاح الفيومي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420905,
+   "name": "فرحه مجدى ابراهيم سعد رمضان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420907,
+   "name": "فرحه محمود محمد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420908,
+   "name": "فرحه مختار صلاح على",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420909,
+   "name": "فردوس احمد عبداللاه جاد البنا",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420910,
+   "name": "فريد محمد خلف ابو بكر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420911,
+   "name": "فريدة ياسر أحمد علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420912,
+   "name": "فهد محمد فوزي عبد القادر احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420913,
+   "name": "فؤاد احمد فؤاد احمد عوض",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420914,
+   "name": "فؤاد شريف فؤاد احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420915,
+   "name": "فيلوباتير رفعت فوزي عطالله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420916,
+   "name": "فيولا هاني انيس نظير",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420917,
+   "name": "كاترين امير مكرم فوزي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420918,
+   "name": "كاترين نبيل زكي شحاته",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420919,
+   "name": "كارين مينا صبري كامل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420920,
+   "name": "كرم الله محمود عبدالعليم سعد شحاته",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420921,
+   "name": "كريم امجد انور علي النيلي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420922,
+   "name": "كريم عثمان جابر البيهي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420923,
+   "name": "كريم محمد عبدالمقصود عبدالغني يوسف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420924,
+   "name": "كريم محمد عبده اسماعيل محمد سلامه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420925,
+   "name": "كريم محمد كمال احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420927,
+   "name": "كريم محمود ربيع عبدالجواد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420928,
+   "name": "كريم مسعد فرج يوسف محمود هلال",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420929,
+   "name": "كريم مصطفي محمد محمود السيد الصعيدي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420930,
+   "name": "كمال هاني كمال عبدالحميدعبدة دويدار",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420931,
+   "name": "كنزي السيد محمد احمد أبوزيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420932,
+   "name": "كنوز ايمن سيد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420933,
+   "name": "كنوز نشأت علي أحمد درويش",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420934,
+   "name": "كيرلس اسحاق ابراهيم يوسف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420935,
+   "name": "كيرلس كمال كامل عطا",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420936,
+   "name": "كيرلس هرون يعقوب دروس",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420937,
+   "name": "لاشين سعد احمد حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420938,
+   "name": "لقاء عماد أحمد حميده",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420939,
+   "name": "لمياء احمد السيد ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420942,
+   "name": "مارتن متي ذكي منصور",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420943,
+   "name": "مازن احمد سعيد عبدالحليم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420944,
+   "name": "مازن جمال فهمي عبد الرحيم محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420945,
+   "name": "مازن سعيد محمود محمد بخيت",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420946,
+   "name": "مازن عماد عبد الهادي محمد سليمان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420947,
+   "name": "مازن محمد انور حسين عبد الخالق",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420948,
+   "name": "مازن محمد عبدالعال عبداللطيف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420949,
+   "name": "مازن وائل محمد دسوقي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420950,
+   "name": "مازن وليد سعد على",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420951,
+   "name": "ماهر ياسر فكري الشربيني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420952,
+   "name": "مجدلين ناجي لويز نجيب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420953,
+   "name": "مجدي محمد مجدي فرج احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420954,
+   "name": "محروس عبدالعزيز محروس",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420955,
+   "name": "محمد ابراهيم احمد حماد عبدالمنعم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420956,
+   "name": "محمد ابراهيم اسماعيل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420957,
+   "name": "محمد ابراهيم سمير",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420958,
+   "name": "محمد ابراهيم فريج عبداللطيف خضر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420959,
+   "name": "محمد احمد أدهم محمد رجب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420960,
+   "name": "محمد احمد جمعة عبدالسلام",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420961,
+   "name": "محمد احمد حسن ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420962,
+   "name": "محمد احمد سعد محمد عبد القوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420963,
+   "name": "محمد احمد سعيد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420965,
+   "name": "محمد احمد عبدالحميد ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420966,
+   "name": "محمد احمد عطيه احمد غانم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420967,
+   "name": "محمد احمد محمد ابراهيم ابو العلا",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420968,
+   "name": "محمد احمد محمد شبل محمد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420969,
+   "name": "محمد احمد محمد نجار سعيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420970,
+   "name": "محمد احمد محمد هاشم حافظ سليم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420971,
+   "name": "محمد احمد محمود حسن الجيلاني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420972,
+   "name": "محمد اسامه عبد الرؤف سيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420973,
+   "name": "محمد اسامه محمد احمد ابراهيم رجب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420974,
+   "name": "محمد اشرف حسين السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420976,
+   "name": "محمد السعيد عبدالفتاح سليم البحراوى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420977,
+   "name": "محمد السيد احمد احمد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420979,
+   "name": "محمد السيد منصور صالح",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420980,
+   "name": "محمد ايمن احمد محمد احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420981,
+   "name": "محمد ايمن عبدالحميد ابراهيم ابوالنور",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420982,
+   "name": "محمد ايهاب محمد الامير",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420983,
+   "name": "محمد إبراهيم محمد السيد أحمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420984,
+   "name": "محمد إسماعيل جابر السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420985,
+   "name": "محمد إيهاب محمود ابوستيته",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420986,
+   "name": "محمد أبوالعلا محمد احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420987,
+   "name": "محمد أحمد عبده محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420988,
+   "name": "محمد أحمد محمد عصام الدين جاد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420989,
+   "name": "محمد أسامه عبد المؤمن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420990,
+   "name": "محمد أيمن أبو زيد سليم عبدالرحمن جاد الله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420991,
+   "name": "محمد تامر رشاد العدوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420992,
+   "name": "محمد تامر عبد الحميد محمد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420994,
+   "name": "محمد جابر محمد فرغلي مبارك",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420995,
+   "name": "محمد جلال عوض عبدالله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420996,
+   "name": "محمد جلال محمد احمد ايوب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420997,
+   "name": "محمد جمعه محمد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420998,
+   "name": "محمد حاتم فاروق جاد عبدالحميد الخرادلي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2420999,
+   "name": "محمد حافظ ماهر حافظ حمدون",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421000,
+   "name": "محمد حامد اسماعيل حامد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421001,
+   "name": "محمد حامد محمود كمال",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421002,
+   "name": "محمد حريص العبد قنديل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421004,
+   "name": "محمد حسن محمد حسن محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421005,
+   "name": "محمد حسين السيد حسين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421006,
+   "name": "محمد حسين السيد محمد ابو بكر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421007,
+   "name": "محمد حسين حسن عبد المجيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421008,
+   "name": "محمد حلمي حسن محمد برمو",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421009,
+   "name": "محمد حمدى احمد محمود محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421011,
+   "name": "محمد حمدي متولي احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421012,
+   "name": "محمد حنفي محمود عبد الرحمن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421013,
+   "name": "محمد خالد احمد سمير عبد المنعم دياب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421014,
+   "name": "محمد خالد عبد الحميد عبد العزيز",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421015,
+   "name": "محمد خالد محمد علي المرسي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421016,
+   "name": "محمد خميس عبد العزيز محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421017,
+   "name": "محمد دياب ابراهيم أحمد فريك",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421018,
+   "name": "محمد ذكي مصطفى ذكي مصطفى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421019,
+   "name": "محمد رأفت عبدالفتاح محمد القصاص",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421020,
+   "name": "محمد رجب رمضان اسماعيل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421021,
+   "name": "محمد رجب محمد حبش",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421022,
+   "name": "محمد رجب هلال شعبان عطية",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421023,
+   "name": "محمد رشاد محمد حسن الشيمي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421024,
+   "name": "محمد رضا عبد الباسط مهدي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421025,
+   "name": "محمد رضا عبد الرسول محمد عبد الرسول",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421026,
+   "name": "محمد رضا محمد ابراهيم عواد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421027,
+   "name": "محمد رياض عبداللطيف غريب طايل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421028,
+   "name": "محمد سالم مصطفى الطنطاوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421029,
+   "name": "محمد سعد ابوالحمد ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421030,
+   "name": "محمد سعد على سعد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421031,
+   "name": "محمد سعد محروس سعد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421032,
+   "name": "محمد سعيد حلمي رسلان عبدالفتاح",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421033,
+   "name": "محمد سعيد عبدالحميد احمد ناصر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421034,
+   "name": "محمد سعيد فوزي أحمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421035,
+   "name": "محمد شريف محمد محمود اسماعيل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421036,
+   "name": "محمد شعبان مصطفي حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421037,
+   "name": "محمد شوقي ابراهيم عبد الجواد عبد النبي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421038,
+   "name": "محمد شوقي عنتر طنطاوي طنطاوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421041,
+   "name": "محمد صبحي محمد اسماعيل ابراهيم حرحش",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421042,
+   "name": "محمد صلاح فرغلي سيد احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421044,
+   "name": "محمد طارق سعد عبد السلام حجازى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421045,
+   "name": "محمد عادل احمد سلام حمادي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421046,
+   "name": "محمد عادل عبدالباري عبدالحميد عبدالباري",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421047,
+   "name": "محمد عادل محمد السيد خليفة",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421048,
+   "name": "محمد عاصم السيد الزغبي بكر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421049,
+   "name": "محمد عبد الحميد محمد عبد الحميد محمد ندا",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421052,
+   "name": "محمد عبد الكريم محمد عباس",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421053,
+   "name": "محمد عبد المولي راغب اسماعيل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421054,
+   "name": "محمد عبد الوهاب محمد عبد الوهاب محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421055,
+   "name": "محمد عبدالستار السيد حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421056,
+   "name": "محمد عبدالعزيز أحمد سلطان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421057,
+   "name": "محمد عبدالقادر محمد عبدالقادر دويدار",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421058,
+   "name": "محمد عبدالله توفيق محمود الفيومى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421059,
+   "name": "محمد عبدالله علي حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421060,
+   "name": "محمد عبده امام عبده",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421061,
+   "name": "محمد عثمان محمد عثمان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421062,
+   "name": "محمد عصام احمد محمد ابو الفضل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421063,
+   "name": "محمد عصام رمضان مرسي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421065,
+   "name": "محمد علي حسن اسماعيل الديب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421066,
+   "name": "محمد علي دياب ابراهيم دياب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421068,
+   "name": "محمد عماد الدين محمد مصطفى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421069,
+   "name": "محمد عماد محمد عبد المنعم رفاعى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421070,
+   "name": "محمد عماد محمد محمود حبوه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421071,
+   "name": "محمد عمر محمد احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421072,
+   "name": "محمد عمرو عبد العزيز محمد الغنام",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421073,
+   "name": "محمد عميره احمد محمد دياب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421074,
+   "name": "محمد عوض محمد عوض السعدني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421075,
+   "name": "محمد عيد كمال مصطفي غنام",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421076,
+   "name": "محمد عيد محمود علواني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421077,
+   "name": "محمد فايز عبدالله محمد الجداوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421078,
+   "name": "محمد فتحى محمد ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421080,
+   "name": "محمد فتحي مصطفي بركات",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421081,
+   "name": "محمد فريد سعد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421082,
+   "name": "محمد فؤاد عطيه عطيه قميحه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421083,
+   "name": "محمد كامل محمد أحمد جعبوب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421084,
+   "name": "محمد مجدي السيد حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421085,
+   "name": "محمد مجدي السيد حسن محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421086,
+   "name": "محمد مجدي محمد علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421087,
+   "name": "محمد مجدي محمد محمد عثمان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421088,
+   "name": "محمد محمد ابراهيم عقل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421089,
+   "name": "محمد محمد محبوب عبدالرازق نصار",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421090,
+   "name": "محمد محمود علي عبداللاه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421091,
+   "name": "محمد محمود كمال عبدالجواد حسين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421092,
+   "name": "محمد محمود محمد عباس رمضان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421094,
+   "name": "محمد مصطفى السيد مصطفى محمد المصرى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421095,
+   "name": "محمد مصطفى خميس على",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421096,
+   "name": "محمد مصطفي سعد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421097,
+   "name": "محمد مظهر محمد ابوضيف احمد عذب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421098,
+   "name": "محمد منصور محمد متولي فرج",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421099,
+   "name": "محمد مؤمن عبدالغفار سليمان علوني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421100,
+   "name": "محمد ناصر اسماعيل خلف السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421101,
+   "name": "محمد نبيل محمد فرج علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421102,
+   "name": "محمد نشأت محمود عطيه مليكه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421103,
+   "name": "محمد نصير محمود عبد الغفار الهواري",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421104,
+   "name": "محمد نعيم محمد عبدالعاطي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421105,
+   "name": "محمد هانى محمد عبد الفتاح قطب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421106,
+   "name": "محمد هاني عبد العظيم بيومي الليثي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421107,
+   "name": "محمد وائل محمد محمد البربري",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421108,
+   "name": "محمد وحيد محمد علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421109,
+   "name": "محمد ياسر السعيد عبد القادر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421110,
+   "name": "محمد ياسر السيد شحاته طلبه احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421111,
+   "name": "محمد ياسر عبد الستار عبد العزيز علاء الدين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421112,
+   "name": "محمد ياسر محمد ابراهيم البنا",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421113,
+   "name": "محمد يحيى عبد الغني محمد برمو",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421114,
+   "name": "محمد يسر السيد محمد السيد شتيوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421115,
+   "name": "محمد يسري محمد عبدالفتاح",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421116,
+   "name": "محمد يوسف ابراهيم عبدالفتاح",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421117,
+   "name": "محمود ابو الخير عبد العال ابراهيم البياني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421118,
+   "name": "محمود احمد السعيد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421119,
+   "name": "محمود احمد عبد المجيد محمد شبراوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421120,
+   "name": "محمود احمد فتحي احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421121,
+   "name": "محمود احمد محمد عبده البرلسي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421122,
+   "name": "محمود احمد محمود رمضان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421123,
+   "name": "محمود احمد نسيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421124,
+   "name": "محمود ادهم محمد ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421125,
+   "name": "محمود الشحات إبراهيم غالي محمد بنوان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421126,
+   "name": "محمود إبراهيم رفاعي محمد عامر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421127,
+   "name": "محمود إبراهيم محمد البسيوني المرازقي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421128,
+   "name": "محمود حسن السيد حسن درويش",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421129,
+   "name": "محمود حسن علي طقيشم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421131,
+   "name": "محمود خليل السيد خليل احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421132,
+   "name": "محمود رضا عبد العزيز إبراهيم على",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421133,
+   "name": "محمود رضا عبد الله محمد ابراهيم شلبي جديد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421134,
+   "name": "محمود سامح محمود عبدالعال",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421136,
+   "name": "محمود سامي عبدالمحسن علي عفيفي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421137,
+   "name": "محمود سعيد شعبان محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421138,
+   "name": "محمود سعيد فوزي محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421140,
+   "name": "محمود عبد العال عبد العزيز شحاته السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421142,
+   "name": "محمود محسن احمد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421143,
+   "name": "محمود محمد احمد طلعت السيد احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421144,
+   "name": "محمود محمد احمد محمد يوسف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421146,
+   "name": "محمود محمد حسن ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421147,
+   "name": "محمود محمد عبد الموجود عبد الفتاح",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421148,
+   "name": "محمود محمد عزت مصطفى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421149,
+   "name": "محمود محمد فوزي محمد",
+   "customMessage": "عشان انت شخص مميز عن بقية الدفعة حبيت اكتبلك انا بنفسي كل سنة وانت طيب اخويا فوزي وينعاد عليك الايام بخير يارب"
+ },
+ {
+   "academic_id": 2421151,
+   "name": "محمود محمد كمال عبدالسلام",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421152,
+   "name": "محمود محمد محمود أبو زيد غانم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421153,
+   "name": "محمود محمد محمود قاسم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421154,
+   "name": "محمود مصطفي إبراهيم محمد ربيع",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421155,
+   "name": "محمود منصور عيد عبد المعطي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421156,
+   "name": "محمود موسى مندور محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421157,
+   "name": "محمود وليد ابراهيم عبد النبي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421158,
+   "name": "مرام محمد عباس محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421159,
+   "name": "مرام محمد فؤاد السيد سليمان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421160,
+   "name": "مرح محمد بسيوني محمد إبراهيم بسيوني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421161,
+   "name": "مرفت محمد حجاج محمد خليل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421162,
+   "name": "مروان اشرف عباس عبدالحميد جمعه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421163,
+   "name": "مروان حسن عبدالرازق حسن مسلم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421164,
+   "name": "مروان خالد محمود السيد رمضان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421165,
+   "name": "مروان علاء الدين السيد رشيد عمر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421166,
+   "name": "مروان عمرو رمضان السنوسي علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421167,
+   "name": "مروان عوض السيد سليمان القصاص",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421168,
+   "name": "مروان محمد مصطفي عبد الغني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421169,
+   "name": "مروة عماد خليفه السيد الغرينى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421170,
+   "name": "مروه إبراهيم صابر حماد رشوان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421171,
+   "name": "مروه ياسر محروس عبد القادر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421172,
+   "name": "مريم ابراهيم السيد زكي سليمان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421174,
+   "name": "مريم احمد ابو سيف سليمان يوسف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421175,
+   "name": "مريم احمد مهدى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421176,
+   "name": "مريم السيد عبدالحميد محمد حسبو",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421177,
+   "name": "مريم أسامه عبد القادر محسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421178,
+   "name": "مريم جمال محمود علي شنقار",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421179,
+   "name": "مريم زكي فرج ابراهيم احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421180,
+   "name": "مريم سامح محمد محى الدين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421181,
+   "name": "مريم صابر عيد باهي عيدحمدان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421182,
+   "name": "مريم طه المغاوري محمود سليم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421183,
+   "name": "مريم عباس رمضان محمد خليل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421184,
+   "name": "مريم عمرو محمد محمد احمد شاهين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421185,
+   "name": "مريم ماهر جوده احمد عثمان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421186,
+   "name": "مريم محمد زغلول عبدالهادي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421187,
+   "name": "مريم محمد سلامه السيد سلامه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421188,
+   "name": "مريم محمد شوقى عبد اللطيف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421189,
+   "name": "مريم محمد عمران ابراهيم بخيت",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421190,
+   "name": "مريم محمود موسى محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421191,
+   "name": "مريم مصطفى محمد مصطفى مصطفى ابو شنب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421192,
+   "name": "مريم وليد محمد عبدالرحيم احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421194,
+   "name": "مسعد صبري ربيع محمود الاشوح",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421196,
+   "name": "مصطفى ابراهيم عبدالعال على",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421197,
+   "name": "مصطفى اشرف محمد مصطفى شحات أبو سلامه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421198,
+   "name": "مصطفى السيد محمد حسين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421199,
+   "name": "مصطفى أنيس خميس كشك",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421200,
+   "name": "مصطفى حسين نونو حسين بدران",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421201,
+   "name": "مصطفى رمضان يونس محمد عليوه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421202,
+   "name": "مصطفى عيد حسن مصطفى نصار",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421203,
+   "name": "مصطفى محمد السيد ابراهيم محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421204,
+   "name": "مصطفى محمد حسنى ابو السعود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421205,
+   "name": "مصطفى محمد رشاد موسى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421206,
+   "name": "مصطفى محمد كمال حسن جاد الله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421207,
+   "name": "مصطفى محمد مصطفى الحلواني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421208,
+   "name": "مصطفى محمد مصطفى إبراهيم الخراشي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421209,
+   "name": "مصطفى محمد مصطفى محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421210,
+   "name": "مصطفى محمود محمود محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421211,
+   "name": "مصطفى هيثم عزت مصطفى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421213,
+   "name": "مصطفي سعيد مصطفي محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421214,
+   "name": "مصطفي عاطف محمد محمد ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421215,
+   "name": "مصطفي عصام عبد الغني محمد شحاته",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421216,
+   "name": "مصطفي محمود ابو العينين خاطر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421217,
+   "name": "مصطفي محمود عبداللطيف محمود مصطفى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421218,
+   "name": "مصطفي منصور عبدالرحمن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421219,
+   "name": "معاذ احمد عبد السيد نصر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421220,
+   "name": "معاذ بهاء شحاتة عبدالسلام",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421221,
+   "name": "معاذ محمد رفيق فرغلي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421222,
+   "name": "معتز بالله ناصر احمد طه راتب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421223,
+   "name": "معوض أيمن معوض علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421224,
+   "name": "ملك احمد السيد عبد الراضي فرج",
+   "customMessage": "عشان انتي شخص مميز عن بقية الدفعة حبيت اكتبلك انا بنفسي كل سنة وانتي طيبة يا توتا وينعاد عليكي الايام بخير يارب ويكش تصونوها 😂😂"
+ },
+ {
+   "academic_id": 2421225,
+   "name": "ملك احمد زكريا احمد عثمان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421226,
+   "name": "ملك اشرف سليمان ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421228,
+   "name": "ملك رمضان محمد رمضان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421229,
+   "name": "ملك ماهر احمد شامخ",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421230,
+   "name": "ملك محروس محمود حسين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421231,
+   "name": "ملك محمد احمد عبدالرحمن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421232,
+   "name": "ملك محمد صبحي محمد عبد الحكيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421233,
+   "name": "ملك محمد عبدالرحيم عبدالعال محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421234,
+   "name": "ملك محمد متولي عوض",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421235,
+   "name": "ملك محمد محمود مهلل عبد الصادق",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421236,
+   "name": "ملك مسعود سعد سعد العمراوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421238,
+   "name": "منار احمد سعد عبد العظيم السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421239,
+   "name": "منار رمضان عبد الحليم حامد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421240,
+   "name": "منار محمد عبد الوكيل حامد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421241,
+   "name": "منار مسعد حمدي عبدالقادر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421242,
+   "name": "منة الله ابراهيم عبدالعزيز احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421243,
+   "name": "منة الله اسماعيل محمود محمد الطوابه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421244,
+   "name": "منة الله اكرامي عبدالواحد سالم الشيخ",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421245,
+   "name": "منة الله حسن حسين عباس",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421246,
+   "name": "منة الله رزق عبدالفتاح اسماعيل احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421248,
+   "name": "منة الله محمد محمد محمود المنشاوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421249,
+   "name": "منة الله محمود عبد الجواد طه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421250,
+   "name": "منة الله مصطفى على عامر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421251,
+   "name": "منة عبد العاطي عبد النظير أحمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421252,
+   "name": "منه احمد حسن محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421253,
+   "name": "منه احمد صفوت محمد الصادق",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421254,
+   "name": "منه السيد عبدالحميد محمد حسبو",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421255,
+   "name": "منه الله أحمد عبدالمحسن زكى أحمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421256,
+   "name": "منه الله تامر أحمد محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421257,
+   "name": "منه الله عبد المحسن فؤاد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421258,
+   "name": "منه الله محمد صبري حسن حسين احمد حسين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421259,
+   "name": "منه الله محمد محمد محمد قايد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421260,
+   "name": "منه الله ياسر صبري عاشور",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421261,
+   "name": "منه علاء سعد عبدالحميد الزلبانى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421262,
+   "name": "منه عيد فتحي السعداوي عبد الحميد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421263,
+   "name": "منه محمد السيد البدري محمد علي بدوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421264,
+   "name": "مني ادهم رشاد عبدالمعطي الشرقاوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421265,
+   "name": "مني محمد عبد السميع شهاب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421266,
+   "name": "مها احمد خليفه محمد حماده",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421267,
+   "name": "مها عصام عبداللطيف جميعى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421268,
+   "name": "مهاب محمد عبد الجواد محمد حسين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421270,
+   "name": "مهند عمرو محمد علي عوض",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421271,
+   "name": "مهند هادي فاروق محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421273,
+   "name": "مؤمن حسين محمد عبد اللطيف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421274,
+   "name": "مؤمن رضا شعبان توفيق",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421275,
+   "name": "مؤمن صابر السيد احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421276,
+   "name": "مؤمن قطب مصطفى قطب شتا",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421277,
+   "name": "مؤمن محمد السيد محمد ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421278,
+   "name": "مؤمن محمد سعيد يوسف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421279,
+   "name": "مى انور مرعى عبدالله شعيب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421280,
+   "name": "مي الصافي علي علي ابوبكر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421281,
+   "name": "مي حسن محمد عبد اللطيف الغرباوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421282,
+   "name": "مي علي سعيد عطية محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421283,
+   "name": "مي محمود عبد المقصود عبد المطلب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421284,
+   "name": "ميادة صابر عبداللطيف ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421285,
+   "name": "ميرنا السيد شعبان عدلان فرهود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421286,
+   "name": "ميرنا أسعد راضي متي عبد المسيح",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421287,
+   "name": "ميرنا محمد احمد محمود المنير",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421288,
+   "name": "ميرنا هشام أحمد عرفه طبيخه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421289,
+   "name": "ميرنا وليد جمعه حسن النمر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421290,
+   "name": "ميرنا وليد عبد الواحد علي حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421291,
+   "name": "ميره اسامه كامل منان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421292,
+   "name": "مينا عوض باسيلي عوض حنا",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421293,
+   "name": "مينا هاني سعيد فهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421294,
+   "name": "نادية مصطفى عبدالرحيم عاطف القصاص",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421295,
+   "name": "نادين سامي عبدالحميد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421296,
+   "name": "نانسي ناصر محمد احمد محمد البسيوني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421297,
+   "name": "ناهد مصطفي علي عبدالله ابو الحسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421298,
+   "name": "نبيلة الشحات محمد السيد شعبان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421299,
+   "name": "نجلاء فتحي سميح جوده",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421300,
+   "name": "ندا إبراهيم محمد إبراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421301,
+   "name": "ندا شعبان محمد رمضان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421302,
+   "name": "ندا نصر رمضان احمد شعبان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421303,
+   "name": "ندا يسرى عبدالواحد على مرسى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421304,
+   "name": "ندى ابراهيم سعد عبد الرؤوف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421305,
+   "name": "ندى احمد عبد المقصود علي هيكل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421306,
+   "name": "ندى ايمن محمد يسين محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421307,
+   "name": "ندى حسام محمد محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421309,
+   "name": "ندى صبحى محمد شقلوف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421310,
+   "name": "ندى ضيف الله برانى عبدالله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421311,
+   "name": "ندى عاشور عبد الكريم خميس",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421312,
+   "name": "ندى عبد اللاه عبد الونيس محمود محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421313,
+   "name": "ندى عمر فرج يونس مسلم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421314,
+   "name": "ندى مجدي محمد عبدالرحمن محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421315,
+   "name": "ندى مساعد محمد حميده ابوبارى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421317,
+   "name": "ندي اسماعيل صابر عباس خليل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421318,
+   "name": "ندي جمعه السيد حسبو",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421319,
+   "name": "ندي خالد صالح الفرماوى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421320,
+   "name": "ندي سعد مبارك السيد ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421321,
+   "name": "ندي محمد الكناني احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421322,
+   "name": "ندي محمد مرسي عبد الصمد الحلاج",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421323,
+   "name": "ندي محمود احمد عثمان حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421324,
+   "name": "ندي محمود حامد ابراهيم ابراهيم الغرباوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421325,
+   "name": "ندي محمود علي ابراهيم عبدالطيف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421326,
+   "name": "ندي محمود محمد احمد الصباغ",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421327,
+   "name": "ندي مصطفي عبد الونيس حمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421328,
+   "name": "نرفانا احمد محمود محمد خليفه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421329,
+   "name": "نسرين محمد بلال عبد العاطي احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421330,
+   "name": "نسمة ابراهيم محمد محمد قوم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421331,
+   "name": "نسمة مدحت محمد عبدالمالك",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421332,
+   "name": "نسمه مصطفى محمد رجب نصر ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421333,
+   "name": "نسمه ناجي عوض محمود محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421334,
+   "name": "نشوي ربيع سعيد عبد العظيم ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421335,
+   "name": "نصر السيد نصر عبد الرحيم عيسى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421336,
+   "name": "نعمه رمضان فهمي سليمان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421337,
+   "name": "نغم عربى حسنين على",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421338,
+   "name": "نهاد منصور هيبه صالح",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421339,
+   "name": "نهال عبد الناصر محمد اسماعيل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421340,
+   "name": "نهي هاشم ابراهيم حسن موسي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421341,
+   "name": "نور احمد محمد مصطفي محمد حسن الفحام",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421342,
+   "name": "نور الدين حمدي حسن محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421344,
+   "name": "نور محمد ابراهيم احمد الجوهري",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421346,
+   "name": "نور محمد احمد محمد حسين الجندي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421347,
+   "name": "نور محمد جابر السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421348,
+   "name": "نور محمد حسن عبدالفتاح حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421349,
+   "name": "نور محمد طلعت ابراهيم عيسي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421350,
+   "name": "نورالدين محمود حسين ابراهيم احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421351,
+   "name": "نوران سمير محمد سليمان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421352,
+   "name": "نوران على محمد جميعي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421353,
+   "name": "نوره عبدالجواد احمد ضحاوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421354,
+   "name": "نوره عبدالله ثابت عبده ثابت",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421355,
+   "name": "نوره عيد محمود حسن حراز",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421356,
+   "name": "نورهان احمد عبد الحميد احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421359,
+   "name": "نورهان اوسامة احمد خميس محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421360,
+   "name": "نورهان شعبان ابراهيم محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421361,
+   "name": "نورهان عبدالرحمن عبدالكريم محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421362,
+   "name": "نورهان محمد شعبان عبدالرحمن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421363,
+   "name": "نورهان محمد عبدالهادي محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421364,
+   "name": "نورهان محمد محمد مصطفي ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421365,
+   "name": "نورهان محمود محمد عبدالستار",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421366,
+   "name": "نورهان ممدوح محمد حماد مهران",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421367,
+   "name": "نورهان هاني عبدالفضيل محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421368,
+   "name": "نورين شريف صلاح فتح الله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421369,
+   "name": "نورين فطين حسام الدين محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421370,
+   "name": "نيرة خميس صابر حسن محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421371,
+   "name": "نيرة صالح محمد صالح السحت",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421372,
+   "name": "نيرمين جابر بيومي عبدالمنعم الفقي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421373,
+   "name": "نيره عبدالرحمن السيد عبدالله نصر حويقة",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421374,
+   "name": "نيره عبدالله المحمدي محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421375,
+   "name": "نيره مسعد محمد سعد النجار",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421376,
+   "name": "نيفين مسعود محروس حسن حسن شكر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421377,
+   "name": "هاجر احمد رجب السيد شبل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421378,
+   "name": "هاجر السيد مصطفي خليل عبد الفتاح",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421379,
+   "name": "هاجر طه ابو المكارم مصطفى شهاب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421380,
+   "name": "هاجر علي ابراهيم عبد العاطي ابراهيم حجر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421382,
+   "name": "هاجر محمد احمد عبد الرحيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421383,
+   "name": "هاجر ممدوح رجب محمد رجب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421384,
+   "name": "هادي رجب عبد الجواد بريك",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421385,
+   "name": "هاشم السيد هاشم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421386,
+   "name": "هانى جرجس نصيف جرجس",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421387,
+   "name": "هاني محمد حسن الفار",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421388,
+   "name": "هايدي احمد صلاح محمود الجوهرى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421389,
+   "name": "هايدي مرضي عثمان حسن عمران",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421390,
+   "name": "هايدي هاني السيد إبراهيم إبراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421391,
+   "name": "هبة الله محمد عوض درويش الجندى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421392,
+   "name": "هبه احمد مصطفى السيد علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421393,
+   "name": "هبه رضا محمد عبدالله حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421394,
+   "name": "هبه صبحي ابراهيم بهنسي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421395,
+   "name": "هبه مجدي محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421396,
+   "name": "هبه محمد عطيه فتوح فرج",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421397,
+   "name": "هدى مجدى فتحى محمود مكاوى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421398,
+   "name": "هدى محمد احمد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421399,
+   "name": "هدير محمد قطب قطب حسانين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421400,
+   "name": "هشام بكري فاروق عبدالمنطلب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421401,
+   "name": "هشام عاطف محمد مختار ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421402,
+   "name": "هشام محمد نصير شلقاني حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421403,
+   "name": "هنا أشرف عبداللطيف عبدالحميد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421404,
+   "name": "هنا عادل انور مصطفي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421405,
+   "name": "هنا هيثم علي السيد وراد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421406,
+   "name": "هناء اشرف محمد رمضان طايل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421407,
+   "name": "هند صبري جمعة محمود زقيزق",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421408,
+   "name": "وداد منصور سلامه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421409,
+   "name": "وفاء جمعه أحمد محروس",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421410,
+   "name": "وفاء سبيته سليمان عثمان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421411,
+   "name": "وفاء عبدالمنعم صابر محمد عبدالله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421412,
+   "name": "وفاء عزت محمد محمد احمد سعد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421413,
+   "name": "ولاء فايز محمد حامد الجماس",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421414,
+   "name": "يارا إبراهيم حسن علي علي أحمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421415,
+   "name": "يارا علي عبدالهادي علي ابو صقر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421416,
+   "name": "يارا محمد عبد الموجود محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421417,
+   "name": "يارا هاني نجيب محمد سرور",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421418,
+   "name": "ياسر محمود عبد التواب محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421419,
+   "name": "ياسر هاني عبدالستار سيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421420,
+   "name": "ياسمين ايمن عبد الشافي احمد مطر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421421,
+   "name": "ياسمين سالم علي علي ابو بكر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421422,
+   "name": "ياسمين سعد محمد عطيه بسيوني",
+   "customMessage": "عشان انتي شخص مميز عن بقية الدفعة حبيت اكتبلك انا بنفسي كل سنة وانتي طيبة يا فراولتي وينعاد عليكي الايام بخير يارب وتردي بكلام زي البني ادمين مش بستيكرات 😂😂"
+ },
+ {
+   "academic_id": 2421424,
+   "name": "ياسمين طه لطفي فرحات",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421425,
+   "name": "ياسمين عبد الجواد جمعه عبد السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421426,
+   "name": "ياسمين عبد العزيز محمد محمود حمادة",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421428,
+   "name": "ياسين محمد عبد الحليم السيد قطب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421429,
+   "name": "يحي مجدي محمد الدمرداش",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421430,
+   "name": "يحيى رضا يحيي إبراهيم عيسى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421431,
+   "name": "يحيى محمد صبحي محمود محمد خليفه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421432,
+   "name": "يحيي احمد فتح الله علي علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421433,
+   "name": "يحيي محمد بهنسي محمد بهنسي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421434,
+   "name": "يحيي محمود سعد سالم محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421437,
+   "name": "يمن أسامة إبراهيم محمود إبراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421438,
+   "name": "يمنى ايمن احمد عبدالله عبدالرحمن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421439,
+   "name": "يوستينا سعيد بشاره صموئيل سويحه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421441,
+   "name": "يوسف احمد ابو طالب عبد الحميد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421442,
+   "name": "يوسف احمد حلمي محمد نور",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421443,
+   "name": "يوسف احمد صبحى عبد المطلب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421444,
+   "name": "يوسف احمد عبدالرزاق عبدالحميد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421445,
+   "name": "يوسف احمد عصمت محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421446,
+   "name": "يوسف احمد فؤاد حافظ البصيلي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421448,
+   "name": "يوسف احمد مبروك فرهود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421449,
+   "name": "يوسف احمد محمد سليمان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421450,
+   "name": "يوسف احمد محمد مدني مهدي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421451,
+   "name": "يوسف اسامة محمد عبد الله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421452,
+   "name": "يوسف اسماعيل رمضان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421453,
+   "name": "يوسف اسماعيل محمد ابراهيم البسيوني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421454,
+   "name": "يوسف اشرف رجب محمد علي الشناوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421455,
+   "name": "يوسف اشرف رشوان حسين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421456,
+   "name": "يوسف اشرف عبده محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421457,
+   "name": "يوسف اشرف محمد علي ابراهيم",
+   "customMessage": "عشان انت شخص مميز عن بقية الدفعة حبيت اكتبلك انا بنفسي كل سنة وانت طيب اخويا الجو وينعاد عليك الايام بخير يارب"
+ },
+ {
+   "academic_id": 2421458,
+   "name": "يوسف السيد عباس محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421459,
+   "name": "يوسف السيد علي محمد بصيلة",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421460,
+   "name": "يوسف السيد يحيى بركات محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421461,
+   "name": "يوسف ايمن جرجس عزيز",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421462,
+   "name": "يوسف ايمن عطا علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421463,
+   "name": "يوسف إبراهيم محمد جعبوب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421464,
+   "name": "يوسف أحمد عبد المنعم علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421465,
+   "name": "يوسف بسيوني يوسف بسيوني يوسف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421466,
+   "name": "يوسف حامد محمد رزق البنواني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421467,
+   "name": "يوسف حسام الدين محمد مصطفى عبد المجيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421469,
+   "name": "يوسف حسن على حسن محمد محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421470,
+   "name": "يوسف حسن علي عبدالجليل خليل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421471,
+   "name": "يوسف حمدي عبد المنعم عنتر خليل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421472,
+   "name": "يوسف حمدي محمد احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421473,
+   "name": "يوسف خميس عبد المولي محمد البساتيني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421474,
+   "name": "يوسف خميس محمد حسين صفار",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421475,
+   "name": "يوسف رضا محمد حسني محمد نجيب ياسين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421476,
+   "name": "يوسف رضوان عبد الرازق",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421477,
+   "name": "يوسف سامح نبيل حليم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421478,
+   "name": "يوسف سامي فتحي عبدالعاطي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421479,
+   "name": "يوسف سعيد محمد احمد علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421480,
+   "name": "يوسف سمير محمد زايد موسي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421481,
+   "name": "يوسف شريف محمد رشدي علي خليل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421482,
+   "name": "يوسف شعبان متولي حسن علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421483,
+   "name": "يوسف صابر محمد عطيه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421484,
+   "name": "يوسف طاهر حسن محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421485,
+   "name": "يوسف عاصم محمد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421486,
+   "name": "يوسف عبد المجيد أحمد عبد المجيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421487,
+   "name": "يوسف عبدالخالق عبدالخالق",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421488,
+   "name": "يوسف عثمان شعبان عبد السلام البنا",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421489,
+   "name": "يوسف عصام الدين محمد عبدالسلام الجندي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421490,
+   "name": "يوسف عصام حامد عبدالموجود حسنين",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421491,
+   "name": "يوسف علاء نصر محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421492,
+   "name": "يوسف على محمود محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421493,
+   "name": "يوسف فوزي محمود احمد حبش",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421494,
+   "name": "يوسف قاسم محمد ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421495,
+   "name": "يوسف كامل ياسين عبد العاطي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421496,
+   "name": "يوسف كرم محمد خليفه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421497,
+   "name": "يوسف مجدي عبدالعزيز أبوالحسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421498,
+   "name": "يوسف مجدي محي الدين احمد علام",
+   "customMessage": "عشان انت شخص مميز عن بقية الدفعة حبيت اكتبلك انا بنفسي كل سنة وانت طيب اخويا علام وينعاد عليك الايام بخير يارب"
+ },
+ {
+   "academic_id": 2421501,
+   "name": "يوسف محمد احمد محمد احمد عبدربه",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421502,
+   "name": "يوسف محمد السيد محمد عامر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421503,
+   "name": "يوسف محمد امام عبد العزيز",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421504,
+   "name": "يوسف محمد حمدى ابو خطوه محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 1285430426,
+   "name": "يوسف محمد حنفي محمود عبدالنبي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421506,
+   "name": "يوسف محمد صابر عبداللطيف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421508,
+   "name": "يوسف محمد عبدالمنعم محمد رميلي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421509,
+   "name": "يوسف محمد علي عبدالعاطي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421510,
+   "name": "يوسف محمد عيد فراج",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421511,
+   "name": "يوسف محمد محمد ابوزيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421512,
+   "name": "يوسف محمد محمد نمنم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421513,
+   "name": "يوسف محمود محمد السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421514,
+   "name": "يوسف مصطفى سمير مصطفى محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421515,
+   "name": "يوسف مصطفي مهني محمد غلاب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421516,
+   "name": "يوسف منتصر احمد أبراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421517,
+   "name": "يوسف منعم محمود علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421518,
+   "name": "يوسف موسي علي مصطفي عبد الصمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421519,
+   "name": "يوسف هاني محمود محمد خميس",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421520,
+   "name": "يوسف وائل علي احمد احمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421521,
+   "name": "يوليانو ماهر ميلاد فؤاد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421522,
+   "name": "يونس جمعه يونس عبد المجيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421523,
+   "name": "يوسف امير ابراهيم عبدالمجيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421524,
+   "name": "يوسف احمد عبد الرحمن احمد محمد علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421527,
+   "name": "امير شعبان عاشور احمد ماضي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421528,
+   "name": "اسماعيل محمد اسماعيل محمد محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421529,
+   "name": "ريهام كمال عبده محمد سعد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421530,
+   "name": "سهيلة السيد جويدة عوض",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421531,
+   "name": "محمود سعيد مساعد مرسي ابو فرج",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421532,
+   "name": "عبدالله نبيل العمروسي السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421533,
+   "name": "محمد ياسر محمد صبري عبد الله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421536,
+   "name": "هبه محمد حسن عبد الوهاب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421537,
+   "name": "عبدالله حسني عبد المجيد خليل حمام",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421538,
+   "name": "عمر طارق عبد العزيز علي بخيت",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421539,
+   "name": "عبدالله علي متولي عبدالجواد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421540,
+   "name": "امنية احمد محمد حسن محارم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421542,
+   "name": "ملك احمد عبدالرحمن احمد عبدالباقي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421543,
+   "name": "بلال قدري احمد عبدالحميد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421545,
+   "name": "عبدالرحمن محمد احمد احمد الخواجة",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421546,
+   "name": "بثينة جبر فتحي إبراهيم الشرقاوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421548,
+   "name": "كريم حسام خليل رجب السيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421553,
+   "name": "معتز عزت سعد محمد علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421554,
+   "name": "عبدالرحمن محمد عبدالمنعم علوان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421555,
+   "name": "اسماعيل جمعة مصطفى اسماعيل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421557,
+   "name": "يوسف محمد يوسف يوسف علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421558,
+   "name": "ايمان عبدالحليم عبدالغني حميده",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421559,
+   "name": "يوسف محمد يوسف عبدالعزيز",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421561,
+   "name": "محمد احمد محمد مصطفي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421562,
+   "name": "عمر احمد حمزة محمد نمير",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421563,
+   "name": "محمد السيد علي احمد علي ابراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421564,
+   "name": "مهند محمد عبد الحميد محمود غلاب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421565,
+   "name": "أحمد محمد سيد أحمد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421567,
+   "name": "اشرف  اسامة حلمى ابو السعود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421568,
+   "name": "منصور صلاح محمد عطية",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421570,
+   "name": "رجب سالم معروف السيد غنيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421571,
+   "name": "صابرين سعد محمد حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421572,
+   "name": "علا محسوب حسن خليل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421573,
+   "name": "احمد محمد شيخون عبدالراضي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421574,
+   "name": "عامر محمد عبدالرؤوف محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421575,
+   "name": "عبد الرحمن عبد الفتاح احمد عبد الفتاح",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421576,
+   "name": "منة الله عادل عبد الحميد الشريف",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421577,
+   "name": "كيرلس روماني رمزي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421578,
+   "name": "بلال محمد صالح محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421579,
+   "name": "احمد ايمن المحمدى عبد الرازق",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421580,
+   "name": "رحمة سامح علي عبد اللاه",
+   "customMessage": "عشان انتي شخص مميز عن بقية الدفعة حبيت اكتبلك انا بنفسي كل سنة وانتي طيبة يا رحومة وينعاد عليكي الايام بخير يارب"
+ },
+ {
+   "academic_id": 2421581,
+   "name": "جان فيكتور زاخر جاب الله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421582,
+   "name": "احمد صابر محمد خضر ابوبكر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2421583,
+   "name": "عمر علي عبدالقادر محمد محمود",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422000,
+   "name": "ابتسام سعيد محمود الشناوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422001,
+   "name": "احمد بدر عبد العزيز",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422002,
+   "name": "أحمد كريم محمد احمد الشاذلى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422003,
+   "name": "اروى علاء علي الصعيدي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422004,
+   "name": "اسلام عبدالله جمعه حسن حجازي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422005,
+   "name": "ايمان رضا الحسينى عبده شعبان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422006,
+   "name": "ايه محمد عادل ابراهيم رشوان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422007,
+   "name": "أحمد محمد محمد حجازي غانم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422008,
+   "name": "بسمله محمود احمد خليل النحال",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422009,
+   "name": "حبيبه حنفى رجب ابراهيم عيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422010,
+   "name": "حبيبه محمد السيد أمام البهي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422011,
+   "name": "حسن جمال سعد رزق عبيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422012,
+   "name": "خالد محمد ابراهيم محمد سليم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422013,
+   "name": "رحمه سامى فوزى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422014,
+   "name": "زياد جمال محمد الخشوعي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422015,
+   "name": "ساره محمد احمد شمندي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422016,
+   "name": "سعيد عبدالمالك فرحات محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422017,
+   "name": "شريف محمود محمد خطاب",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422018,
+   "name": "عاصم عاطف محمد احمد زيتون",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422019,
+   "name": "عبد الرحمن مصطفى محمد عزت",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422020,
+   "name": "عبدالرحمن وليد نصر موسي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422021,
+   "name": "عبد العزيز عرفه عبد الروؤف عبد الهادي السعدني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422022,
+   "name": "عبد المنعم محمد عبد المنعم زيتون",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422023,
+   "name": "عبدالرحمن محمد عبدالحق محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422024,
+   "name": "عبدالله شوقي محمد درويش",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422025,
+   "name": "على محمد رمضان محمد عيسى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422026,
+   "name": "علي يوسف علي سعد إبراهيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422027,
+   "name": "علي يوسف محمد عبد السلام",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422028,
+   "name": "عمر محمد عبد العظيم",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422029,
+   "name": "عمرو سمير محمد أحمد حسن",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422030,
+   "name": "كريم خالد محمد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422031,
+   "name": "محمد السيد عبد الحميد محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422032,
+   "name": "محمد أمين عبداللطيف عميره",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422033,
+   "name": "محمد صبحي فؤاد مصطفي رضوان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422034,
+   "name": "محمد عصام محمد علي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422035,
+   "name": "محمد محمود محمود محمد الشربيني",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422036,
+   "name": "مصطفى محمد عبدالعزيز عسقلانى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422037,
+   "name": "مصطفى محمد عبدالقادر علي يونس",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422038,
+   "name": "منار رمضان عطيه على المنزلاوى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422039,
+   "name": "منه طلعت زهير صالح",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422040,
+   "name": "نسمه سمير عمران عبد القادر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422041,
+   "name": "هاجر حمدي ربيع ابراهيم خلف الله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422042,
+   "name": "هاجر كرم سعيد ذكي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422043,
+   "name": "هناء عبدالحليم احمد حمدى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422044,
+   "name": "وسام علي انور محمد عبدالله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422045,
+   "name": "ياسمين أحمد عبدالعزيز عبد القوي الطويل",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422046,
+   "name": "داليا عبدالسلام امين عبدالصمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422047,
+   "name": "شيماء سعيد انور سعيد عبد المجيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422048,
+   "name": "حسين سعيد شوقي محمد عبد القادر",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422049,
+   "name": "مصطفي حامد محمود كامل الشرقاوي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422050,
+   "name": "نور الامير عبدالغنى مصطفى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422051,
+   "name": "رودينا ابراهيم حسن احمد عزام",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2422052,
+   "name": "بسمله جمال سعيد مصطفي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2430015,
+   "name": "احمد حازم رجب الغنام",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2430033,
+   "name": "احمد محمد ابراهيم اسماعيل حشيش",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2430038,
+   "name": "احمد محمد حلمي ابراهيم علي درويش",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2430151,
+   "name": "عبدالرحمن ابراهيم بسيوني محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2430182,
+   "name": "عمرو عبد الناصر الششتاوى عبد الفتاح الجندى",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2430308,
+   "name": "نورهان محمد محمود مصطفي",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2440012,
+   "name": "احمد ماهر توفيق مرسي محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2440021,
+   "name": "اسماء محمد طاهر سيد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2440077,
+   "name": "فاروق حسن محمد حسن محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2440095,
+   "name": "محمد عبد الهادي محمد عبد الله",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2440101,
+   "name": "محمد هاني السيد سليم محمد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2440108,
+   "name": "محمود عاشور محمد شعبان",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2460148,
+   "name": "منار محمود حسن حسين شكري",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2460178,
+   "name": "هند ناجي فرج عبد الونيس  عبد الجواد",
+   "customMessage": ""
+ },
+ {
+   "academic_id": 2460182,
+   "name": "مريم محمود ابو  الفتوح",
+   "customMessage": ""
+ }
+]
